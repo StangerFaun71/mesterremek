@@ -1,0 +1,136 @@
+
+.auth__form .auth__form-row--password {
+  display: grid;
+  gap: 0.75em;
+}
+
+
+.auth__form .auth__form-row--password .pw-field {
+  position: relative;
+  inline-size: 100%;
+}
+
+
+.auth__form .auth__form-row--password .pw-field > input {
+  inline-size: 100%;
+  padding-inline-end: 3.25em;
+}
+
+
+.auth__form .auth__form-row--password .pw-field > .password-toggle {
+  position: absolute;
+  right: 0.75em;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 2.25em;
+  height: 2.25em;
+  display: grid;
+  place-items: center;
+
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+}
+
+.auth__form
+  .auth__form-row--password
+  .pw-field
+  > .password-toggle:focus-visible {
+  outline: 2px solid var(--clr-accent-light);
+  outline-offset: 2px;
+  border-radius: 0.35em;
+}
+
+
+.auth__form .auth__form-row--password .pw-strength {
+  display: grid;
+  gap: 0.6em;
+}
+
+.auth__form .auth__form-row--password .pw-strength__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.auth__form .auth__form-row--password .pw-strength__title {
+  font-size: 0.95em;
+  color: color-mix(in oklab, var(--clr-main-light), transparent 15%);
+}
+
+.auth__form .auth__form-row--password .pw-strength__badge {
+  padding: 0.25em 0.75em;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9em;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.auth__form .auth__form-row--password .pw-strength__bar {
+  height: 0.65em;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.auth__form .auth__form-row--password .pw-strength__fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  transition:
+    width 180ms ease,
+    background-color 180ms ease;
+  background: #777;
+}
+
+/* Color states */
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="weak"]
+  .pw-strength__fill {
+  background: #ffcc00;
+}
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="weak"]
+  .pw-strength__badge {
+  background: #ffcc00;
+  color: #1b1b1b;
+  border-color: transparent;
+}
+
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="medium"]
+  .pw-strength__fill {
+  background: #ff7a00;
+}
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="medium"]
+  .pw-strength__badge {
+  background: #ff7a00;
+  color: #1b1b1b;
+  border-color: transparent;
+}
+
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="strong"]
+  .pw-strength__fill {
+  background: #2dd4bf;
+}
+.auth__form
+  .auth__form-row--password
+  .pw-strength[data-level="strong"]
+  .pw-strength__badge {
+  background: #2dd4bf;
+  color: #08302b;
+  border-color: transparent;
+}

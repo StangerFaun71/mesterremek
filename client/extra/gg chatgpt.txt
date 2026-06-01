@@ -1,0 +1,531 @@
+Gavel Gallery – Online Aukciósház Projekt Dokumentáció
+Tartalomjegyzék
+
+Bevezetés
+
+Projekt célja és motiváció
+
+Csapatbemutatás
+
+Rendszeráttekintés
+
+Funkcionális követelmények
+
+Nem funkcionális követelmények
+
+Technológiai stack
+
+Rendszerarchitektúra
+
+Adatbázis-tervezés
+
+Backend működés
+
+WebSocket alapú valós idejű rendszer
+
+Frontend felépítés
+
+3D elemek integrációja (Three.js)
+
+Fájlfeltöltés (Multer)
+
+Hitelesítés és biztonság
+
+Aukció logika és üzleti szabályok
+
+Szűrés, rendezés és keresés
+
+Profilkezelés
+
+Nemzetköziesítés (8 nyelv)
+
+Reszponzív design
+
+UI/UX és arculati koncepció
+
+Logó és grafikai elemek
+
+Teljesítményoptimalizálás
+
+Hibakezelés
+
+Tesztelés
+
+Jövőbeli fejlesztési lehetőségek
+
+Összegzés
+
+Mellékletek
+
+1. Bevezetés
+
+A Gavel Gallery egy háromfős csapat által fejlesztett online aukciós webalkalmazás, amely modern és régiségek adásvételére szolgál valós idejű licitrendszerrel.
+
+A projekt célja egy technikailag kiemelkedő, valós idejű frissítéseket alkalmazó rendszer létrehozása, amely WebSocket technológiával működik polling nélkül.
+
+2. Projekt célja és motiváció
+Fő cél:
+
+Egy modern, többnyelvű, reszponzív online aukciósház létrehozása, amely:
+
+Lehetővé teszi a felhasználók számára aukciók létrehozását
+
+Licitálást biztosít aktív aukciókra
+
+Valós idejű frissítéseket nyújt WebSocket segítségével
+
+Modern és klasszikus design elemeket ötvöz
+
+Kiemelkedő tulajdonság:
+
+A projekt egyik fő megkülönböztető eleme:
+
+Valós idejű frissítés polling nélkül – WebSocket alapú architektúra
+
+3. Csapatbemutatás
+
+Csapattagok:
+
+[NÉV_1] – Backend fejlesztő
+
+[NÉV_2] – Frontend fejlesztő
+
+[NÉV_3] – UI/UX és grafika
+
+(helykitöltő – kitöltendő)
+
+4. Rendszeráttekintés
+
+A rendszer két fő részből áll:
+
+Backend:
+
+Node.js
+
+Express
+
+SQLite adatbázis
+
+WebSocket szerver
+
+Frontend:
+
+HTML
+
+CSS
+
+JavaScript
+
+Three.js
+
+Font Awesome
+
+5. Funkcionális követelmények
+5.1 Felhasználói funkciók
+
+Regisztráció
+
+Bejelentkezés
+
+JWT alapú hitelesítés
+
+Profil oldal
+
+Aukció létrehozása
+
+Aukció szerkesztése
+
+Aukció törlése (licit nélkül)
+
+Licitálás
+
+Képfeltöltés
+
+Aukció szűrés és rendezés
+
+Saját aukciók megtekintése
+
+Megnyert aukciók megtekintése
+
+6. Nem funkcionális követelmények
+
+Teljes reszponzivitás
+
+8 nyelv támogatása
+
+Valós idejű frissítések
+
+Biztonságos jelszókezelés (bcrypt)
+
+JWT token alapú autentikáció
+
+Maximum 10 kép aukciónként
+
+5%-os minimum licit emelés
+
+7. Technológiai Stack
+Backend:
+
+Node.js
+
+Express
+
+SQLite
+
+bcrypt
+
+jsonwebtoken
+
+multer
+
+ws (WebSocket)
+
+Frontend:
+
+HTML5
+
+CSS3
+
+Vanilla JavaScript
+
+Three.js
+
+Font Awesome
+
+Design:
+
+Adobe Illustrator (logó és ikonok)
+
+8. Rendszerarchitektúra
+Client (Browser)
+    ↓
+REST API (Express)
+    ↓
+SQLite Database
+
+WebSocket Server
+    ↕
+Live Clients
+9. Adatbázis-tervezés
+Táblák:
+users
+
+id
+
+username
+
+email
+
+password_hash
+
+created_at
+
+categories
+subcategories
+auctions
+auction_images
+bids
+
+Kapcsolatok:
+
+Egy user több aukciót hozhat létre
+
+Egy aukcióhoz több kép tartozhat
+
+Egy aukcióhoz több licit tartozhat
+
+Egy kategóriához több alkategória
+
+(Indexek optimalizálva: status, end_time, auction_id)
+
+10. Backend működés
+
+A backend RESTful API elven működik.
+
+Fő endpointok:
+Auth
+
+POST /api/register
+
+POST /api/login
+
+Auctions
+
+GET /api/auctions
+
+GET /api/auctions/:id
+
+POST /api/auctions
+
+PUT /api/auctions/:id
+
+DELETE /api/auctions/:id
+
+Bids
+
+POST /api/auctions/:id/bid
+
+Profile
+
+GET /api/me
+
+GET /api/me/auctions
+
+GET /api/me/won
+
+11. WebSocket alapú valós idejű rendszer
+
+A rendszer broadcast mechanizmussal működik.
+
+Fő WebSocket események:
+
+initial_auctions
+
+auction_created
+
+auction_updated
+
+auction_deleted
+
+bid_update
+
+auction_ended
+
+A WebSocket kapcsolat biztosítja, hogy:
+
+Minden licit azonnal megjelenik
+
+Új aukció azonnal látható
+
+Aukció lezárás automatikusan frissül
+
+12. Frontend felépítés
+Oldalak:
+
+Főoldal (aukciók listája)
+
+Aukció részletező oldal
+
+Profil oldal
+
+Bejelentkezés / Regisztráció
+
+Client-side pagination alkalmazva.
+
+13. 3D elemek (Three.js)
+
+A projekt vizuális különlegessége:
+
+3D modellek integrálása
+
+Interaktív vizuális elemek
+
+Felhasználás célja:
+
+Modern megjelenés
+
+Egyedi design élmény
+
+14. Fájlfeltöltés (Multer)
+
+Maximum 10 kép
+
+Első kép automatikusan primary
+
+Kép törlés primary újrakiosztással
+
+Upload könyvtár statikus kiszolgálása
+
+15. Hitelesítés és biztonság
+
+bcrypt jelszó hash
+
+JWT token (12 óra)
+
+Auth middleware
+
+Jogosultság ellenőrzés szerkesztésnél/törlésnél
+
+Saját aukcióra nem lehet licitálni
+
+16. Aukció logika
+Állapotok:
+
+pending
+
+active
+
+ended
+
+cancelled
+
+Automatikus státusz frissítés 10 másodpercenként.
+
+Minimum licit:
+
+aktuális ár + 5%
+
+17. Szűrés és rendezés
+
+Szűrés:
+
+Kategória
+
+Alkategória
+
+Aktív
+
+Minimum ár
+
+Maximum ár
+
+Rendezés:
+
+Lejárat
+
+Létrehozás
+
+Kezdő ár
+
+Aktuális ár
+
+18. Profilkezelés
+
+Profil tartalmazza:
+
+Felhasználónév
+
+Email
+
+Regisztráció dátuma
+
+Aukciók száma
+
+Licitek száma
+
+Saját aukciók
+
+Megnyert aukciók
+
+19. Nemzetköziesítés (8 nyelv)
+
+Támogatott nyelvek:
+
+[NYELV_1]
+
+[NYELV_2]
+
+[NYELV_3]
+
+[NYELV_4]
+
+[NYELV_5]
+
+[NYELV_6]
+
+[NYELV_7]
+
+[NYELV_8]
+
+(kitöltendő)
+
+20. Reszponzív design
+
+Mobil optimalizált
+
+Tablet nézet
+
+Desktop nézet
+
+Flexbox / Grid alapú layout
+
+21. UI/UX koncepció
+Színpaletta:
+
+Lila
+
+Barna / Bézs
+
+Stílus:
+
+Modern + antik elemek
+
+Görög oszlop motívum
+
+22. Logó és grafika
+
+Logó elemei:
+
+Aukciós kalapács
+
+Talp = görög oszlop
+
+Adobe Illustratorban készült.
+
+23. Teljesítményoptimalizálás
+
+Indexek adatbázisban
+
+WebSocket polling helyett
+
+Dinamikus SQL építés
+
+Limitált kép méret
+
+Client-side pagination
+
+24. Hibakezelés
+
+400 – Hibás kérés
+
+401 – Jogosulatlan
+
+403 – Tiltott
+
+404 – Nem található
+
+500 – Szerverhiba
+
+25. Tesztelés
+
+Funkcionális tesztek
+
+Edge case tesztek
+
+Több kliens szimuláció
+
+WebSocket stressz teszt
+
+(kitöltendő részletesen)
+
+26. Jövőbeli fejlesztések
+
+Fizetési rendszer integráció
+
+Admin felület
+
+Értesítések emailben
+
+Licit hosszabbítás utolsó pillanatban
+
+Chat funkció
+
+Értékelési rendszer
+
+27. Összegzés
+
+A Gavel Gallery projekt egy technikailag komplex, valós idejű, többnyelvű aukciós rendszer, amely modern webtechnológiákat alkalmaz.
+
+A WebSocket integráció és a 3D elemek használata kiemeli a projektet a hagyományos CRUD alkalmazások közül.
+
+28. Mellékletek
+
+ER diagram (helykitöltő)
+
+Architektúra diagram (helykitöltő)
+
+API dokumentáció (helykitöltő)
+
+UI wireframe (helykitöltő)
+
+Telepítési útmutató (helykitöltő)

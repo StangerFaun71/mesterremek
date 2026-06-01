@@ -1,0 +1,26 @@
+my auction /:id  put és delete
+
+friss feltoltesnel nincs kep (await upload???) 
+
+auction.html bid placeholder nem valtozik bid utan
+
+auction title too long doesnt break
+
+auction active i18n
+
+i18n timer
+local time format
+
+onload animations
+
+auction odometer
+auction active label
+
+lang select not tabbable
+
+password eye
+
+terms and conditions, priv policy
+
+
+auctions ending case

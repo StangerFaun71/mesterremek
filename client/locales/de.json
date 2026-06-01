@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Startseite",
+    "auctions": "Gavel Gallery | Auktionen",
+    "auction": "Gavel Gallery | Auktion",
+    "edit": "Gavel Gallery | Auktion bearbeiten",
+    "sell": "Gavel Gallery | Verkaufen",
+    "about": "Gavel Gallery | Über uns",
+    "how": "Gavel Gallery | So funktioniert es",
+    "profile": "Gavel Gallery | Profil",
+    "register": "Gavel Gallery | Registrierung",
+    "login": "Gavel Gallery | Anmeldung"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Erstelle dein Konto!",
+      "subheading": "Erstelle dein Gavel Gallery Konto und beginne einfach zu kaufen und zu verkaufen.</br>Werde Teil einer wachsenden Community, in der du Artikel einstellen, Gebote abgeben und deine Aktivitäten an einem sicheren Ort verfolgen kannst.</br>Die Registrierung ist schnell und unkompliziert und bietet sofortigen Zugriff auf alle Funktionen und ein personalisiertes Auktionserlebnis.",
+      "heading-mobile": "Jetzt registrieren!",
+      "subheading-mobile": "Starte jetzt deine Reise!",
+
+      "login": "Schon ein Konto? <a class='link' href='login.html'>Anmelden</a>"
+    },
+    "login": {
+      "heading": "Melde dich jetzt an!",
+      "subheading": "Willkommen zurück bei Gavel Gallery.</br>Melde dich an, um auf dein Konto zuzugreifen, deine Angebote zu verwalten, Auktionen zu verfolgen und in Echtzeit zu bieten.</br>Unser sicheres System schützt deine Daten und sorgt für ein reibungsloses Auktionserlebnis.",
+      "heading-mobile": "Jetzt anmelden!",
+      "subheading-mobile": "Setze deine Reise fort!",
+
+      "register": "Noch kein Konto? <a class='link' href='register.html'>Registrieren</a>"
+    },
+    "form": {
+      "firstname": "Vorname",
+      "firstname_placeholder": "Max",
+      "lastname": "Nachname",
+      "lastname_placeholder": "Mustermann",
+      "email": "E-Mail",
+      "email_placeholder": "maxmustermann@gmail.com",
+      "password": "Passwort",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Passwortstärke: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Schwach",
+      "password_strength_fair": "Mittel",
+      "password_strength_good": "Gut",
+      "password_strength_strong": "Stark",
+      "confirm_password": "Passwort bestätigen",
+      "accept-terms": "Ich akzeptiere die <a class='link' href='#'>AGB</a> und die <a class='link' href='#'>Datenschutzerklärung</a>",
+      "register": "Registrieren",
+      "login": "Anmelden"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Auktionen",
+    "sell": "Verkaufen",
+    "about": "Über uns",
+    "how": "So funktioniert es",
+    "register": "Registrieren",
+    "login": "Anmelden"
+  },
+
+  "hero": {
+    "heading": "Zuverlässige Auktionen",
+    "subheading": "Das Expertenteam von Gavel Gallery sorgt dafür, dass deine Werte in guten Händen sind.<br>Biete oder verkaufe deine Artikel mit voller Sicherheit.",
+    "cta": "Jetzt bieten",
+    "column": {
+      "front": "Skulpturen",
+      "top": "Uhren",
+      "back": "Antiquitäten",
+      "bottom": "& mehr"
+    }
+  },
+
+  "index": {
+    "trendy": "Trend-Auktionen",
+    "featured": "Empfohlene Auktionen"
+  },
+
+  "notification": {
+    "newAuction": "Neue Auktion:",
+    "bidSuccess": "Gebot abgegeben!",
+    "intError": "Gebot muss eine ganze Zahl sein!"
+  },
+
+  "auctions": {
+    "title": "Entdecke <i>Auktionen</i>",
+    "filter": "Filtern nach:",
+    "category": "Kategorie",
+    "subcategory": "Unterkategorie",
+    "price": "Preis",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Zurücksetzen",
+    "active": "Nur aktive",
+
+    "amount": "Angezeigt: ",
+    "sort": "Sortieren nach:",
+    "endingsoon": "Endet bald",
+    "asc": "Preis: niedrig → hoch",
+    "desc": "Preis: hoch → niedrig",
+    "pagination": "Auktionen / Seite:"
+  },
+
+  "auction-card": {
+    "currentbid": "Aktuelles Gebot",
+    "timeRemaining": "Endet in:"
+  },
+
+  "category": {
+    "All": "Alle",
+    "Art": "Kunst",
+    "Electronics": "Elektronik",
+    "Fashion": "Mode",
+    "Other": "Sonstiges"
+  },
+
+  "subcategory": {
+    "All": "Alle",
+    "Other": "Sonstiges",
+
+    "Paintings": "Gemälde",
+    "Sculptures": "Skulpturen",
+    "Prints": "Fotografie",
+
+    "Mobile Phones": "Mobiltelefone",
+    "PCs": "Computer",
+    "Cameras": "Kameras",
+
+    "Jewellery": "Schmuck",
+    "Watches": "Uhren",
+    "Clothings": "Kleidung",
+
+    "Furnitures": "Möbel",
+    "Collectibles": "Sammlerstücke",
+    "Antiques": "Antiquitäten"
+  },
+
+  "timer": {
+    "days": "Tage",
+    "hours": "Stunden",
+    "min": "Min",
+    "sec": "Sek"
+  },
+
+  "auction": {
+    "pending": "Ausstehend",
+    "active": "Aktiv",
+    "ended": "Beendet",
+    "view-all-images": "Alle anzeigen",
+    "description": "Beschreibung",
+    "seller": "(Verkäufer)",
+    "currentbid": "Aktuelles Gebot:",
+    "placebidlabel": "Gib dein Gebot ab",
+    "placebid": "Gebot abgeben",
+    "starttime": "Start:",
+    "endtime": "Ende:",
+    "created": "Erstellt:",
+    "biddinghistory": "Gebotsverlauf",
+    "bids": "Gebote",
+    "nobids": "Noch keine Gebote!",
+    "time": {
+      "ended": "Beendet",
+      "days": "Tage",
+      "hours": "Std",
+      "minutes": "Minuten",
+      "minutes_short": "Min"
+    }
+  },
+
+  "edit": {
+    "title": "Bearbeite deine <i>Auktion</i>",
+    "title_label": "Titel",
+    "description_label": "Beschreibung",
+    "category_label": "Kategorie",
+    "subcategory_label": "Unterkategorie",
+    "starting_bid_label": "Startgebot",
+    "start_time_label": "Startzeit",
+    "end_time_label": "Endzeit",
+    "images_label": "Bilder",
+    "images_hint": "Du kannst bis zu 10 Bilder hochladen. Das erste ist das Hauptbild.",
+    "save_button": "Änderungen speichern",
+    "delete_button": "Auktion löschen"
+  },
+
+  "sell": {
+    "pageTitle": "Erstelle eine <i>Auktion</i>",
+    "title": "Titel <span class='required'>*</span>",
+    "titlePlaceholder": "Titel deiner Auktion",
+    "description": "Beschreibung",
+    "descriptionPlaceholder": "Beschreibe deine Auktion",
+    "startingBid": "Startgebot <span class='required'>*</span>",
+    "category": "Kategorie <span class='required'>*</span>",
+    "subcategory": "Unterkategorie <span class='required'>*</span>",
+    "startTime": "Startzeit <span class='required'>*</span>",
+    "endTime": "Endzeit <span class='required'>*</span>",
+    "uploadPrompt": "Bilder hierher ziehen oder klicken zum Hochladen",
+    "uploadLimit": "Bis zu 10 Bilder (JPG, PNG, GIF, WEBP, max. 10MB je Bild)",
+    "submit": "Auktion hochladen",
+    "loading": "Lädt...",
+
+    "errEndBeforeStart": "Endzeit muss nach der Startzeit liegen!",
+    "errNoImg": "Lade mindestens ein Bild hoch!",
+    "errOversizeImg": "Ein oder mehrere Bilder sind größer als 10 MB!",
+    "errMaxImg": "Maximal 10 Bilder erlaubt!"
+  },
+
+  "about": {
+    "title": "Ein Erbe <i>neu gedacht</i><br/>für moderne Sammler",
+    "sub": "Als moderne Online-Plattform verbindet Gavel Gallery Verkäufer und Käufer über eine einfache und transparente Oberfläche. Unser Ziel ist es, Auktionen für alle zugänglich zu machen – egal ob seltene Stücke, Kunstwerke oder Alltagsgegenstände.",
+    "team": {
+      "title": "Das Team",
+      "sub": "SCHÖPFER DES BESONDEREN",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Leitet Design und entwickelt intuitive Benutzeroberflächen.",
+      "member2title": "Backend",
+      "member2desc": "Entwickelt sichere und skalierbare Server- und API-Strukturen.",
+      "member3title": "Daten & Dokumentation",
+      "member3desc": "Verwaltet Daten und erstellt klare Dokumentationen."
+    },
+    "values": {
+      "title": "Der Gavel Gallery Standard",
+      "sub": "KOMPROMISSLOSE QUALITÄT",
+      "value1title": "Antike Weisheit",
+      "value1desc": "Zeitlose Expertise für jede Auktion.",
+      "value2title": "Moderne Klarheit",
+      "value2desc": "Klare Plattform mit einfacher Navigation.",
+      "value3title": "Absolute Diskretion",
+      "value3desc": "Datenschutz und Sicherheit stehen im Mittelpunkt."
+    },
+
+    "cta": {
+      "title": "Jetzt einfach bieten.",
+      "sub": "Werde Teil einer internationalen Community.",
+      "auctions": "Auktionen entdecken",
+      "register": "Mitglied werden"
+    }
+  },
+
+  "how": {
+    "title": "So <i>funktioniert</i> die Auktion</br>in einfachen Schritten",
+    "sub": "Ein klarer Ablauf vom Start bis zum Ende. Unsere Plattform macht Kaufen und Verkaufen einfach, sicher und effizient.",
+    "process": {
+      "title1": "Für Käufer",
+      "sub1": "Entdecken und bieten",
+      "title2": "Für Verkäufer",
+      "sub2": "Präsentieren und verkaufen",
+      "buyer": {
+        "t1": "Registrieren / Anmelden",
+        "d1": "Kostenlos registrieren und bieten.",
+        "b1": "sichere Verifizierung",
+        "t2": "Gezielt suchen",
+        "d2": "Kategorien durchsuchen und filtern.",
+        "b2": "Kategorien",
+        "b3": "Unterkategorie",
+        "b4": "Sortieren & filtern",
+        "t3": "Gebot abgeben",
+        "d3": "Preise und Zeit im Blick behalten.",
+        "t4": "Gewinnen",
+        "d4": "Höchstes Gebot gewinnt."
+      },
+      "seller": {
+        "t1": "Registrieren / Anmelden",
+        "d1": "Kostenlos Angebote erstellen.",
+        "t2": "Artikel einstellen",
+        "d2": "Details und Bilder hinzufügen.",
+        "b1": "Startpreis",
+        "b2": "Kategorie · Unterkategorie",
+        "b3": "Zeitraum",
+        "t3": "Verwalten",
+        "d3": "Aktivität verfolgen und bearbeiten.",
+        "t4": "Abschluss",
+        "d4": "Höchstes Gebot gewinnt."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Häufig gestellte Fragen",
+      "q1": "Kann ich meine Auktion bearbeiten?",
+      "a1": "Ja, kleinere Änderungen sind möglich.",
+      "q2": "Welche Kategorien gibt es?",
+      "a2": "Über 15 Unterkategorien verfügbar.",
+      "q3": "Wo sehe ich gewonnene Auktionen?",
+      "a3": "Im Profil unter „Gewonnene Auktionen“. ",
+      "q4": "Was passiert am Ende?",
+      "a4": "Das höchste Gebot gewinnt.",
+      "q5": "Gibt es Filter?",
+      "a5": "Ja, nach Preis und Kategorie.",
+      "q6": "Brauche ich zwei Konten?",
+      "a6": "Nein, ein Konto reicht."
+    }
+  },
+
+  "profile": {
+    "welcome": "Willkommen,",
+    "email": "E-Mail:",
+    "memberSince": "Mitglied seit:",
+    "auctionsListed": "Erstellte Auktionen:",
+    "bidsPlaced": "Abgegebene Gebote:",
+    "myAuctions": "Meine Auktionen",
+    "myWonAuctions": "Gewonnene Auktionen",
+    "logout": "Abmelden"
+  },
+
+  "footer": {
+    "site-map__title": "Sitemap",
+    "rights": "© Gavel Gallery 2026. Alle Rechte vorbehalten.",
+    "terms": "AGB",
+    "priv": "Datenschutz"
+  }
+}

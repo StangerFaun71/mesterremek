@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gavel Gallery – Landing</title>
+    <style>
+      /* ====== Base Reset ====== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f5f5f5;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* ====== Layout ====== */
+      .landing {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        aspect-ratio: 16 / 9;
+      }
+
+      .landing-text {
+        flex: 0 0 30%;
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+
+      .landing-text h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #222;
+      }
+
+      .landing-text p {
+        color: #555;
+        line-height: 1.5;
+      }
+
+      .landing-text button {
+        align-self: start;
+        background: #222;
+        color: #fff;
+        border: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 2rem;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: background 0.3s ease;
+      }
+
+      .landing-text button:hover {
+        background: #444;
+      }
+
+      /* ====== 3D Object Area ====== */
+      .landing-visual {
+        flex: 0 0 70%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        perspective: 1000px;
+      }
+
+      .cube {
+        width: 200px;
+        height: 200px;
+        transform-style: preserve-3d;
+        transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+      }
+
+      .cube-face {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #222, #555);
+        border: 2px solid #111;
+        opacity: 0.9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 1.2rem;
+        font-weight: 600;
+        border-radius: 1rem;
+      }
+
+      /* Cube faces */
+      .front {
+        transform: translateZ(100px);
+      }
+      .back {
+        transform: rotateY(180deg) translateZ(100px);
+      }
+      .right {
+        transform: rotateY(90deg) translateZ(100px);
+      }
+      .left {
+        transform: rotateY(-90deg) translateZ(100px);
+      }
+      .top {
+        transform: rotateX(90deg) translateZ(100px);
+      }
+      .bottom {
+        transform: rotateX(-90deg) translateZ(100px);
+      }
+    </style>
+  </head>
+  <body>
+    <section class="landing">
+      <div class="landing-text">
+        <h1>Welcome to Gavel Gallery</h1>
+        <p>
+          Discover, bid, and collect unique works of art from emerging and
+          renowned artists worldwide.
+        </p>
+        <button>Explore Now</button>
+      </div>
+
+      <div class="landing-visual">
+        <div class="cube" id="cube">
+          <div class="cube-face front">Art</div>
+          <div class="cube-face back">Sculpture</div>
+          <div class="cube-face right">Painting</div>
+          <div class="cube-face left">Design</div>
+          <div class="cube-face top">Bid</div>
+          <div class="cube-face bottom">Gallery</div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const cube = document.getElementById("cube");
+      const landingVisual = document.querySelector(".landing-visual");
+
+      landingVisual.addEventListener("mousemove", (e) => {
+        const rect = landingVisual.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rotateY = (x / rect.width - 0.5) * 40; // -20° to +20°
+        const rotateX = (y / rect.height - 0.5) * -40; // -20° to +20°
+        cube.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+
+      landingVisual.addEventListener("mouseleave", () => {
+        cube.style.transform = "rotateX(0deg) rotateY(0deg)";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+<section class="bid-carousel">
+  <h2 class="bid-title">Bid For</h2>
+
+  <div class="collumn-container">
+    <button class="nav-btn prev" aria-label="Previous">&#10094;</button>
+    <div class="collumn">
+      <div class="face front">Sculptures</div>
+      <div class="face bottom">Paintings</div>
+      <div class="face back">Photography</div>
+      <div class="face top">Antiques</div>
+    </div>
+    <button class="nav-btn next" aria-label="Next">&#10095;</button>
+  </div>
+
+  <div class="indicators">
+    <button data-rotate="0" class="active"></button>
+    <button data-rotate="90"></button>
+    <button data-rotate="180"></button>
+    <button data-rotate="270"></button>
+  </div>
+</section>
+
+<style>
+  :root {
+    --clr-accent: gold;
+    --clr-txt: #111;
+  }
+
+  /* --- Layout --- */
+  .bid-carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 6rem 1rem;
+    background: #f8f7f5;
+    perspective: 1200px;
+  }
+
+  .bid-title {
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--clr-txt);
+  }
+
+  /* --- Column container --- */
+  .collumn-container {
+    --_collumn-block-size: 4em;
+    font-size: 2em;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 10em;
+    block-size: var(--_collumn-block-size);
+    perspective: 1200px;
+    perspective-origin: center;
+  }
+
+  .collumn {
+    transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(0.77, 0, 0.175, 1);
+  }
+
+  .collumn .face {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    inline-size: 100%;
+    block-size: 100%;
+    background-color: var(--clr-txt);
+    color: var(--clr-accent);
+    font-family: "Playfair Display", serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    border: 0.15em solid
+      color-mix(in oklab, var(--clr-accent) 15%, var(--clr-txt));
+    border-block-width: 0.075em;
+    outline-offset: -0.5em;
+    outline: 0.15em solid
+      color-mix(in oklab, var(--clr-accent) 15%, var(--clr-txt));
+  }
+
+  /* --- Face placement --- */
+  .face.front {
+    transform: translateZ(calc(var(--_collumn-block-size) / 2));
+  }
+  .face.back {
+    transform: rotateX(180deg) translateZ(calc(var(--_collumn-block-size) / 2));
+  }
+  .face.top {
+    transform: rotateX(90deg) translateZ(calc(var(--_collumn-block-size) / 2));
+  }
+  .face.bottom {
+    transform: rotateX(-90deg) translateZ(calc(var(--_collumn-block-size) / 2));
+  }
+
+  /* --- Indicators --- */
+  .indicators {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+  }
+
+  .indicators button {
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    border: none;
+    background: color-mix(in oklab, var(--clr-txt) 70%, white);
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .indicators button.active {
+    background: var(--clr-accent);
+  }
+
+  /* --- Navigation arrows --- */
+  .nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--clr-txt);
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+    z-index: 2;
+    padding: 0.2em 0.4em;
+  }
+
+  .nav-btn:hover {
+    color: var(--clr-accent);
+    transform: translateY(-50%) scale(1.15);
+  }
+
+  .prev {
+    left: -2em;
+  }
+
+  .next {
+    right: -2em;
+  }
+</style>
+
+<script>
+  const collumn = document.querySelector(".collumn");
+  const indicators = document.querySelectorAll(".indicators button");
+  const prevBtn = document.querySelector(".prev");
+  const nextBtn = document.querySelector(".next");
+
+  let currentIndex = 0;
+  const total = indicators.length;
+  const rotationStep = 90; // each face = 90 degrees
+  let autoplayInterval;
+
+  // === Rotate function ===
+  function rotateTo(index) {
+    // wrap around (handles prev < 0 and next > total)
+    currentIndex = (index + total) % total;
+    const angle = rotationStep * currentIndex;
+
+    // ✅ FIX: remove negative sign here
+    collumn.style.transform = `rotateX(${angle}deg)`;
+
+    // update indicator highlights
+    indicators.forEach((btn, i) =>
+      btn.classList.toggle("active", i === currentIndex)
+    );
+  }
+
+  // === Button events ===
+  indicators.forEach((btn, i) => {
+    btn.addEventListener("click", () => {
+      rotateTo(i);
+      resetAutoplay();
+    });
+  });
+
+  nextBtn.addEventListener("click", () => {
+    rotateTo(currentIndex + 1);
+    resetAutoplay();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    rotateTo(currentIndex - 1);
+    resetAutoplay();
+  });
+
+  // === Autoplay ===
+  function startAutoplay() {
+    autoplayInterval = setInterval(() => {
+      rotateTo(currentIndex + 1);
+    }, 4000);
+  }
+
+  function stopAutoplay() {
+    clearInterval(autoplayInterval);
+  }
+
+  function resetAutoplay() {
+    stopAutoplay();
+    startAutoplay();
+  }
+
+  // Start autoplay
+  startAutoplay();
+
+  // Pause on hover
+  const container = document.querySelector(".collumn-container");
+  container.addEventListener("mouseenter", stopAutoplay);
+  container.addEventListener("mouseleave", startAutoplay);
+</script>

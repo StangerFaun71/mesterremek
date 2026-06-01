@@ -1,0 +1,26 @@
+3 fős weblap projektfeladat
+
+Online aukciósház = Gavel Gallery
+
+registrcio es bejelentkezes
+felhasznalo tud aukciót letrehozni (eladas) és licitálni aktív aukciókra
+
+aukciok rendezese es szurese
+
+html css js
+node js
+
+three js nehany 3d model
+
+kepfeltoltes
+
+es amivel ki akarunk tunni a tobbi projektfeladat kozul: websocket
+valos ideju frissitesek polling nelkul
+create, update, bid, end, stb....
+
+
+modern es regisegek egyaránt => szinpaletta lila es barna/bezs
+logo: egy aukcios kalapacs es talp, de a talp az egy gorog oszlop
+
+8 nyelven
+teljsen reszponziv minden kepernyo mereten

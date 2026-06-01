@@ -1,0 +1,16 @@
+{
+  "navbar": {
+    "home": "Főoldal",
+    "auctions": "Aukciók",
+    "language": "Nyelv"
+  },
+  "index": {
+    "heading": "Üdvözöl a Gavel Galéria",
+    "description": "Fedezd fel és licitálj exkluzív műalkotásokra és gyűjteményekre.",
+    "cta": "Aukciók megtekintése"
+  },
+  "auctions": {
+    "heading": "Jelenlegi Aukciók",
+    "description": "Böngéssz az aktív licitek között, és találd meg következő remekművedet."
+  }
+}

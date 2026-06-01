@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js Hover Model</title>
+  </head>
+  <body>
+    <section id="three-section" class="three-container"></section>
+    <section>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto sed
+      repellat obcaecati nobis tempore? Voluptate natus voluptatibus enim sequi
+      id maiores harum perferendis cupiditate modi accusamus, debitis rem est
+      labore sunt. Rerum ipsa dignissimos, porro nesciunt commodi illum quia
+      veritatis sit quae eum laboriosam vel, unde tempora ut perferendis nisi
+      pariatur veniam alias tempore! Autem facere exercitationem, dicta nemo
+      porro repellendus dolorum architecto nobis similique eos, aliquam mollitia
+      debitis, eaque nulla animi quasi ut minus nisi molestias voluptate laborum
+      quia. Repellendus alias vero harum quae? Sit, omnis corrupti sed ex sunt
+      quia fugiat est assumenda commodi alias eveniet esse quo, nobis quae
+      laboriosam natus, ab consequatur quam nulla rerum aut amet sint.
+      Consequuntur, quod vero. Sapiente est vero molestiae earum. A dolorum
+      delectus deleniti ad repellat dignissimos cum unde corrupti fuga nobis
+    </section>
+  </body>
+</html>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  .three-container {
+    width: 50%;
+    height: 100dvh;
+  }
+</style>
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js"
+    }
+  }
+</script>
+<script type="module">
+  import * as THREE from "three";
+  import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.159.0/examples/jsm/loaders/GLTFLoader.js";
+
+  const container = document.getElementById("three-section");
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(
+    45,
+    container.clientWidth / container.clientHeight,
+    0.1,
+    100
+  );
+  function fitCameraToObject(camera, object, offset = 1.925) {
+    const box = new THREE.Box3().setFromObject(object);
+    const size = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+
+    const maxDim = Math.max(size.x, size.y, size.z);
+    const fov = camera.fov * (Math.PI / 180);
+    let cameraZ = Math.abs(maxDim / 2 / Math.tan(fov / 2)) * offset;
+
+    camera.position.set(center.x, center.y, cameraZ);
+    camera.lookAt(center);
+  }
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(window.devicePixelRatio);
+  container.appendChild(renderer.domElement);
+
+  // LIGHTS
+  const ambient = new THREE.AmbientLight(0xffffff, 0.6);
+  scene.add(ambient);
+
+  const directional = new THREE.DirectionalLight(0xffffff, 0.8);
+  directional.position.set(3, 3, 5);
+  scene.add(directional);
+
+  // LOAD MODEL
+  let model;
+  const loader = new GLTFLoader();
+  loader.load(
+    "../../assets/3d/sculpture_bust_of_roza_loewenfeld.glb",
+    (gltf) => {
+      model = gltf.scene;
+      model.scale.set(0.0025, 0.0025, 0.0025);
+
+      scene.add(model);
+      fitCameraToObject(camera, model);
+    },
+    (xhr) => console.log((xhr.loaded / xhr.total) * 100 + "% loaded"),
+    (err) => console.error("Load error:", err)
+  );
+
+  // INTERACTION
+  let targetRotationX = 0;
+  let targetRotationY = 0;
+  let spinSpeed = 0.005;
+  let isHovering = false;
+
+  container.addEventListener("mouseenter", () => {
+    isHovering = true;
+  });
+  container.addEventListener("mouseleave", () => {
+    isHovering = false;
+    targetRotationX = 0;
+    targetRotationY = 0;
+  });
+  container.addEventListener("mousemove", (e) => {
+    const rect = container.getBoundingClientRect();
+    const mouseX = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    const mouseY = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+    if (isHovering) {
+      targetRotationY = mouseX * 0.5;
+      targetRotationX = -mouseY * 0.3;
+    }
+  });
+
+  // ANIMATE
+  function animate() {
+    requestAnimationFrame(animate);
+    if (model) {
+      if (!isHovering) {
+        model.rotation.y += spinSpeed;
+        model.rotation.x += (0 - model.rotation.x) * 0.05;
+      } else {
+        model.rotation.y += (targetRotationY - model.rotation.y) * 0.05;
+        model.rotation.x += (targetRotationX - model.rotation.x) * 0.05;
+      }
+    }
+    renderer.render(scene, camera);
+  }
+  animate();
+
+  // RESPONSIVE
+  window.addEventListener("resize", () => {
+    fitCameraToObject(camera, model);
+    camera.aspect = container.clientWidth / container.clientHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(container.clientWidth, container.clientHeight);
+  });
+</script>

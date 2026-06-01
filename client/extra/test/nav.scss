@@ -1,0 +1,128 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg-color, #fff);
+  backdrop-filter: blur(10px);
+
+  &__main {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0; /* important for shrink behavior */
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: inherit;
+    flex-shrink: 0;
+  }
+
+  /* ------------------------------ */
+  /* Menu */
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    justify-content: center;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+
+    /* Hidden in mobile mode */
+    &.is-collapsed {
+      position: fixed;
+      inset: 0;
+      background: var(--bg-color, #fff);
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    &.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+
+  &__menu-link {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+    font-size: 1rem;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: -0.2em;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background-color: currentColor;
+      opacity: 0;
+      transform: scaleX(0);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    &:hover::after {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+  }
+
+  /* ------------------------------ */
+  /* Hamburger toggle */
+  &__toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.4rem;
+    width: 2rem;
+    height: 2rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    flex-shrink: 0;
+
+    &-line {
+      height: 2px;
+      width: 100%;
+      background: currentColor;
+      border-radius: 1px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    &.is-active .navbar__toggle-line:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+
+    &.is-active .navbar__toggle-line:nth-child(2) {
+      opacity: 0;
+    }
+
+    &.is-active .navbar__toggle-line:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-shrink: 0;
+  }
+}

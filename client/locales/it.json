@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Home",
+    "auctions": "Gavel Gallery | Aste",
+    "auction": "Gavel Gallery | Asta",
+    "edit": "Gavel Gallery | Modifica asta",
+    "sell": "Gavel Gallery | Vendi",
+    "about": "Gavel Gallery | Chi siamo",
+    "how": "Gavel Gallery | Come funziona",
+    "profile": "Gavel Gallery | Profilo",
+    "register": "Gavel Gallery | Registrazione",
+    "login": "Gavel Gallery | Accesso"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Crea il tuo account!",
+      "subheading": "Crea il tuo account Gavel Gallery e inizia a comprare e vendere con facilità.</br>Unisciti a una comunità in crescita dove puoi pubblicare oggetti, fare offerte e monitorare le tue attività in un unico spazio sicuro.</br>La registrazione è veloce e semplice, con accesso immediato a tutte le funzionalità e a un’esperienza d’asta personalizzata.",
+      "heading-mobile": "Registrati ora!",
+      "subheading-mobile": "Inizia subito il tuo percorso!",
+
+      "login": "Hai già un account? <a class='link' href='login.html'>Accedi</a>"
+    },
+    "login": {
+      "heading": "Accedi al tuo account!",
+      "subheading": "Bentornato su Gavel Gallery.</br>Accedi per entrare nel tuo account, gestire le tue inserzioni, seguire le aste e fare offerte in tempo reale.</br>Il nostro sistema sicuro protegge i tuoi dati garantendo un’esperienza fluida e affidabile.",
+      "heading-mobile": "Accedi ora!",
+      "subheading-mobile": "Continua il tuo percorso!",
+
+      "register": "Non hai un account? <a class='link' href='register.html'>Registrati</a>"
+    },
+    "form": {
+      "firstname": "Nome",
+      "firstname_placeholder": "Giovanni",
+      "lastname": "Cognome",
+      "lastname_placeholder": "Rossi",
+      "email": "Email",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Password",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Sicurezza della password: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Debole",
+      "password_strength_fair": "Discreta",
+      "password_strength_good": "Buona",
+      "password_strength_strong": "Forte",
+      "confirm_password": "Conferma password",
+      "accept-terms": "Accetto i <a class='link' href='#'>Termini e condizioni</a> e la <a class='link' href='#'>Privacy Policy</a>",
+      "register": "Registrati",
+      "login": "Accedi"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Aste",
+    "sell": "Vendi",
+    "about": "Chi siamo",
+    "how": "Come funziona",
+    "register": "Registrati",
+    "login": "Accedi"
+  },
+
+  "hero": {
+    "heading": "Un’esperienza d’asta di cui fidarsi",
+    "subheading": "Il team esperto di Gavel Gallery assicura che i tuoi beni siano in buone mani.<br>Fai offerte o vendi con totale tranquillità.",
+    "cta": "Fai un’offerta",
+    "column": {
+      "front": "Sculture",
+      "top": "Orologi",
+      "back": "Antiquariato",
+      "bottom": "e altro"
+    }
+  },
+
+  "index": {
+    "trendy": "Aste di tendenza",
+    "featured": "Aste in evidenza"
+  },
+
+  "notification": {
+    "newAuction": "Nuova asta:",
+    "bidSuccess": "Offerta inviata!",
+    "intError": "L’offerta deve essere un numero intero!"
+  },
+
+  "auctions": {
+    "title": "Esplora le <i>aste</i>",
+    "filter": "Filtra per:",
+    "category": "Categoria",
+    "subcategory": "Sottocategoria",
+    "price": "Prezzo",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Cancella",
+    "active": "Solo attive",
+
+    "amount": "Mostrati: ",
+    "sort": "Ordina per:",
+    "endingsoon": "In scadenza",
+    "asc": "Prezzo: basso → alto",
+    "desc": "Prezzo: alto → basso",
+    "pagination": "Aste / Pagina:"
+  },
+
+  "auction-card": {
+    "currentbid": "Offerta attuale",
+    "timeRemaining": "Termina tra:"
+  },
+
+  "category": {
+    "All": "Tutte",
+    "Art": "Arte",
+    "Electronics": "Elettronica",
+    "Fashion": "Moda",
+    "Other": "Altro"
+  },
+
+  "subcategory": {
+    "All": "Tutte",
+    "Other": "Altro",
+
+    "Paintings": "Dipinti",
+    "Sculptures": "Sculture",
+    "Prints": "Fotografia",
+
+    "Mobile Phones": "Telefoni",
+    "PCs": "Computer",
+    "Cameras": "Fotocamere",
+
+    "Jewellery": "Gioielli",
+    "Watches": "Orologi",
+    "Clothings": "Abbigliamento",
+
+    "Furnitures": "Mobili",
+    "Collectibles": "Collezionabili",
+    "Antiques": "Antiquariato"
+  },
+
+  "timer": {
+    "days": "giorni",
+    "hours": "ore",
+    "min": "min",
+    "sec": "sec"
+  },
+
+  "auction": {
+    "pending": "In attesa",
+    "active": "Attiva",
+    "ended": "Terminata",
+    "view-all-images": "Vedi tutto",
+    "description": "Descrizione",
+    "seller": "(Venditore)",
+    "currentbid": "Offerta attuale:",
+    "placebidlabel": "Fai la tua offerta",
+    "placebid": "Offri",
+    "starttime": "Inizio:",
+    "endtime": "Fine:",
+    "created": "Creazione:",
+    "biddinghistory": "Storico offerte",
+    "bids": "offerte",
+    "nobids": "Ancora nessuna offerta!",
+    "time": {
+      "ended": "Terminata",
+      "days": "giorni",
+      "hours": "h",
+      "minutes": "minuti",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Modifica la tua <i>asta</i>",
+    "title_label": "Titolo",
+    "description_label": "Descrizione",
+    "category_label": "Categoria",
+    "subcategory_label": "Sottocategoria",
+    "starting_bid_label": "Offerta iniziale",
+    "start_time_label": "Ora di inizio",
+    "end_time_label": "Ora di fine",
+    "images_label": "Immagini",
+    "images_hint": "Puoi caricare fino a 10 immagini. La prima sarà principale.",
+    "save_button": "Salva modifiche",
+    "delete_button": "Elimina asta"
+  },
+
+  "sell": {
+    "pageTitle": "Crea un’<i>asta</i>",
+    "title": "Titolo <span class='required'>*</span>",
+    "titlePlaceholder": "Titolo della tua asta",
+    "description": "Descrizione",
+    "descriptionPlaceholder": "Descrivi la tua asta",
+    "startingBid": "Offerta iniziale <span class='required'>*</span>",
+    "category": "Categoria <span class='required'>*</span>",
+    "subcategory": "Sottocategoria <span class='required'>*</span>",
+    "startTime": "Ora di inizio <span class='required'>*</span>",
+    "endTime": "Ora di fine <span class='required'>*</span>",
+    "uploadPrompt": "Trascina le immagini qui o clicca per caricare",
+    "uploadLimit": "Fino a 10 immagini (JPG, PNG, GIF, WEBP, max 10MB ciascuna)",
+    "submit": "Pubblica asta",
+    "loading": "Caricamento...",
+
+    "errEndBeforeStart": "La fine deve essere dopo l’inizio!",
+    "errNoImg": "Carica almeno un’immagine!",
+    "errOversizeImg": "Una o più immagini superano i 10 MB!",
+    "errMaxImg": "Massimo 10 immagini!"
+  },
+
+  "about": {
+    "title": "Un’eredità <i>reinventata</i><br/>per il collezionista moderno",
+    "sub": "Gavel Gallery collega venditori e acquirenti tramite una piattaforma semplice e trasparente. Il nostro obiettivo è rendere le aste accessibili a tutti, dagli oggetti rari a quelli quotidiani.",
+    "team": {
+      "title": "Il team",
+      "sub": "CREATORI DELL’ECcezionale",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Guida il design e crea interfacce intuitive.",
+      "member2title": "Backend",
+      "member2desc": "Sviluppa sistemi sicuri e scalabili.",
+      "member3title": "Dati & Documentazione",
+      "member3desc": "Gestisce i dati e crea documentazione chiara."
+    },
+    "values": {
+      "title": "Lo standard Gavel Gallery",
+      "sub": "ECCELLENZA SENZA COMPROMESSI",
+      "value1title": "Saggezza antica",
+      "value1desc": "Esperienza senza tempo in ogni asta.",
+      "value2title": "Chiarezza moderna",
+      "value2desc": "Piattaforma chiara e intuitiva.",
+      "value3title": "Discrezione assoluta",
+      "value3desc": "Sicurezza e privacy garantite."
+    },
+
+    "cta": {
+      "title": "Offri con facilità.",
+      "sub": "Unisciti a una comunità internazionale.",
+      "auctions": "Esplora aste",
+      "register": "Diventa membro"
+    }
+  },
+
+  "how": {
+    "title": "Come <i>funziona</i> l’asta</br>in semplici passaggi",
+    "sub": "Un processo chiaro dall’inizio alla fine. La nostra piattaforma rende comprare e vendere semplice e sicuro.",
+    "process": {
+      "title1": "Per acquirenti",
+      "sub1": "Esplora e offri",
+      "title2": "Per venditori",
+      "sub2": "Mostra e vendi",
+      "buyer": {
+        "t1": "Registrati / Accedi",
+        "d1": "Registrazione gratuita per offrire.",
+        "b1": "verifica sicura",
+        "t2": "Ricerca precisa",
+        "d2": "Esplora e filtra categorie.",
+        "b2": "categorie",
+        "b3": "sottocategoria",
+        "b4": "ordina e filtra",
+        "t3": "Fai un’offerta",
+        "d3": "Controlla prezzo e tempo.",
+        "t4": "Vinci",
+        "d4": "Vince l’offerta più alta."
+      },
+      "seller": {
+        "t1": "Registrati / Accedi",
+        "d1": "Registrazione gratuita per vendere.",
+        "t2": "Pubblica oggetto",
+        "d2": "Aggiungi dettagli e immagini.",
+        "b1": "prezzo iniziale",
+        "b2": "categoria · sottocategoria",
+        "b3": "durata",
+        "t3": "Gestisci",
+        "d3": "Segui attività in tempo reale.",
+        "t4": "Chiusura",
+        "d4": "Vince l’offerta più alta."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Domande frequenti",
+      "q1": "Posso modificare l’asta?",
+      "a1": "Sì, modifiche minori sono possibili.",
+      "q2": "Quali categorie ci sono?",
+      "a2": "Oltre 15 sottocategorie.",
+      "q3": "Dove vedo le vinte?",
+      "a3": "Nel profilo → “Vinte”.",
+      "q4": "Cosa succede alla fine?",
+      "a4": "Vince l’offerta più alta.",
+      "q5": "Ci sono filtri?",
+      "a5": "Sì, per prezzo e categoria.",
+      "q6": "Servono due account?",
+      "a6": "No, uno basta."
+    }
+  },
+
+  "profile": {
+    "welcome": "Benvenuto,",
+    "email": "Email:",
+    "memberSince": "Membro dal:",
+    "auctionsListed": "Aste create:",
+    "bidsPlaced": "Offerte effettuate:",
+    "myAuctions": "Le mie aste",
+    "myWonAuctions": "Aste vinte",
+    "logout": "Disconnetti"
+  },
+
+  "footer": {
+    "site-map__title": "Mappa del sito",
+    "rights": "© Gavel Gallery 2026. Tutti i diritti riservati.",
+    "terms": "Termini e condizioni",
+    "priv": "Privacy"
+  }
+}

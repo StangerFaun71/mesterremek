@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Home",
+    "auctions": "Gavel Gallery | Auctions",
+    "auction": "Gavel Gallery | Auction",
+    "edit": "Gavel Gallery | Edit Auction",
+    "sell": "Gavel Gallery | Sell",
+    "about": "Gavel Gallery | About Us",
+    "how": "Gavel Gallery | How It Works",
+    "profile": "Gavel Gallery | Profile",
+    "register": "Gavel Gallery | Registration",
+    "login": "Gavel Gallery | Login"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Create Your Account!",
+      "subheading": "Create your Gavel Gallery account to start buying and selling with ease.</br>Join a growing community where you can list items, place bids, and track your activity in one secure place.</br>Registration is quick and simple, giving you instant access to all platform features and a personalized auction experience.",
+      "heading-mobile": "Register Now!",
+      "subheading-mobile": "Register now to start your journey!",
+
+      "login": "Already have an account? <a class='link' href='login.html'>Login</a>"
+    },
+    "login": {
+      "heading": "Log Into Your Account Now!",
+      "subheading": "Welcome back to Gavel Gallery.</br>Log in to access your account, manage your listings, follow auctions, and place bids in real time.</br>Our secure system ensures your data stays protected while you enjoy a smooth and reliable auction experience.",
+      "heading-mobile": "Log in Now!",
+      "subheading-mobile": "Log in now to continue your journey!",
+
+      "register": "Don't have an account? <a class='link' href='register.html'>Register</a>"
+    },
+    "form": {
+      "firstname": "First name",
+      "firstname_placeholder": "John",
+      "lastname": "Last name",
+      "lastname_placeholder": "Doe",
+      "email": "Email",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Password",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Password strength: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Weak",
+      "password_strength_fair": "Fair",
+      "password_strength_good": "Good",
+      "password_strength_strong": "Strong",
+      "confirm_password": "Confirm password",
+      "accept-terms": "I agree to <a class='link' href='#'>Terms and Conditions</a> and <a class='link' href='#'>Privacy Policy</a>",
+      "register": "Register",
+      "login": "Log in"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Auctions",
+    "sell": "Sell",
+    "about": "About",
+    "how": "How It Works",
+    "register": "Register",
+    "login": "Login"
+  },
+
+  "hero": {
+    "heading": "An Auction Experience You Can Trust",
+    "subheading": "The Gavel Gallery expert team ensures your valuables are in good hands.<br>Bid, or sell your items with complete peace of mind.",
+    "cta": "Bid now",
+    "column": {
+      "front": "Sculptures",
+      "top": "Watches",
+      "back": "Antiques",
+      "bottom": "& More"
+    }
+  },
+
+  "index": {
+    "trendy": "Trendy Auctions",
+    "featured": "Featured Auctions"
+  },
+
+  "notification": {
+    "newAuction": "New auction:",
+    "bidSuccess": "Bid placed!",
+    "intError": "Bid must be an integer!"
+  },
+
+  "auctions": {
+    "title": "Explore <i>Auctions</i>",
+    "filter": "Filter By:",
+    "category": "Category",
+    "subcategory": "Subcategory",
+    "price": "Price",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Clear",
+    "active": "Active only",
+
+    "amount": "Showing: ",
+    "sort": "Sort By:",
+    "endingsoon": "Ending Soonest",
+    "asc": "Price: Low → High",
+    "desc": "Price: High → Low",
+    "pagination": "Auctions / Page:"
+  },
+
+  "auction-card": {
+    "currentbid": "Current Bid",
+    "timeRemaining": "Ends in:"
+  },
+
+  "category": {
+    "All": "All",
+    "Art": "Art",
+    "Electronics": "Electronics",
+    "Fashion": "Fashion",
+    "Other": "Other"
+  },
+
+  "subcategory": {
+    "All": "All",
+    "Other": "Other",
+
+    "Paintings": "Paintings",
+    "Sculptures": "Sculptures",
+    "Prints": "Prints",
+
+    "Mobile Phones": "Mobile Phones",
+    "PCs": "PCs",
+    "Cameras": "Cameras",
+
+    "Jewellery": "Jewellery",
+    "Watches": "Watches",
+    "Clothings": "Clothings",
+
+    "Furnitures": "Furnitures",
+    "Collectibles": "Collectibles",
+    "Antiques": "Antiques"
+  },
+
+  "timer": {
+    "days": "days",
+    "hours": "hours",
+    "min": "min",
+    "sec": "sec"
+  },
+
+  "auction": {
+    "pending": "Pending",
+    "active": "Active",
+    "ended": "Ended",
+    "view-all-images": "View All",
+    "description": "Description",
+    "seller": "(Seller)",
+    "currentbid": "Current Bid:",
+    "placebidlabel": "Place Your Bid",
+    "placebid": "Place Bid",
+    "starttime": "Start:",
+    "endtime": "End:",
+    "created": "Creation:",
+    "biddinghistory": "Bidding History",
+    "bids": "bids",
+    "nobids": "No bids yet!",
+    "time": {
+      "ended": "Ended",
+      "days": "days",
+      "hours": "h",
+      "minutes": "minutes",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Edit Your <i>Auction</i>",
+    "title_label": "Title",
+    "description_label": "Description",
+    "category_label": "Category",
+    "subcategory_label": "Subcategory",
+    "starting_bid_label": "Starting bid",
+    "start_time_label": "Start time",
+    "end_time_label": "End time",
+    "images_label": "Images",
+    "images_hint": "You can upload up to 10 images total. First image will be primary.",
+    "save_button": "Save Changes",
+    "delete_button": "Delete Auction"
+  },
+
+  "sell": {
+    "pageTitle": "Create an <i>Auction</i>",
+    "title": "Title <span class='required'>*</span>",
+    "titlePlaceholder": "Title of your Auction",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe your Auction",
+    "startingBid": "Starting Bid <span class='required'>*</span>",
+    "category": "Category <span class='required'>*</span>",
+    "subcategory": "Subcategory <span class='required'>*</span>",
+    "startTime": "Start Time <span class='required'>*</span>",
+    "endTime": "End Time <span class='required'>*</span>",
+    "uploadPrompt": "Drag & drop images here or click to browse",
+    "uploadLimit": "Up to 10 images (JPG, PNG, GIF, WEBP, max 10MB each)",
+    "submit": "Upload Auction",
+    "loading": "Loading...",
+
+    "errEndBeforeStart": "Auction's end time must be after start time!",
+    "errNoImg": "Upload at least one image!",
+    "errOversizeImg": "One or more images exceed 10 MB in size!",
+    "errMaxImg": "A maximum of 10 images can be uploaded!"
+  },
+
+  "about": {
+    "title": "A legacy <i>reimagined</i><br/>for the modern collector",
+    "sub": "As a modern online platform offering an auction experience, Gavel Gallery connects sellers and buyers through an easy-to-use, transparent interface. Our goal is to make the auction experience accessible to everyone, whether it’s rare items, works of art, or everyday valuables. Users can browse active auctions without registration and filter by categories, price, or condition, helping them quickly find what they are looking for. Our platform is built on security and reliability, while continuously evolving to meet user needs. Gavel Gallery is more than a marketplace: it is a community where value meets interest.",
+    "team": {
+      "title": "Meet the Team",
+      "sub": "CREATORS OF THE EXTRAORDINARY",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Leads design and builds intuitive, responsive user interfaces.",
+      "member2title": "Backend",
+      "member2desc": "Develops secure, scalable server logic and API infrastructure.",
+      "member3title": "Data & Documentation",
+      "member3desc": "Manages data systems and creates clear documentation."
+    },
+    "values": {
+      "title": "The Gavel Gallery standard",
+      "sub": "UNCOMPROMISING EXCELLENCE",
+      "value1title": "Antique wisdom",
+      "value1desc": "Timeless expertise guiding every auction, blending tradition with deep market knowledge to ensure valuable items are understood, appreciated, and fairly presented.",
+      "value2title": "Modern clarity",
+      "value2desc": "A clean, intuitive platform delivering transparent information, smart filters, and seamless navigation so users can confidently explore and bid with ease.",
+      "value3title": "Absolute discretion",
+      "value3desc": "We prioritize privacy and security, safeguarding user data and transactions with trusted systems, ensuring every interaction remains confidential, protected, and reliable."
+    },
+
+    "cta": {
+      "title": "Bid with ease now.",
+      "sub": "Join an international circle of collectors and sellers.",
+      "auctions": "Explore Auctions",
+      "register": "Become a Member"
+    }
+  },
+
+  "how": {
+    "title": "How the auction <i>unfolds</i></br>through easy steps",
+    "sub": "Meticulous process: from Gavel to Gallery.</br>Our platform makes buying and selling through auctions simple, secure, and efficient. Start by creating your account, then explore a wide range of unique items or list your own in just a few steps. Sellers can easily upload details and images, while buyers can browse, place bids, and follow auctions in real time. With transparent pricing, live updates, and a streamlined process from start to finish, everything is designed to give you confidence and control at every stage.",
+    "process": {
+      "title1": "For Buyers",
+      "sub1": "Explore and Place Bids",
+      "title2": "For Sellers",
+      "sub2": "Showcase and Sell Easily",
+      "buyer": {
+        "t1": "Register / Log in",
+        "d1": "Sign up (free) to bid on exclusive lots.",
+        "b1": "secure verification",
+        "t2": "Browse with precision",
+        "d2": "Explore multiple categories & subcategories: art, antiques, furniture, jewellery and more. Refine with filters and order by ending soon or by price.",
+        "b2": "categories",
+        "b3": "subcategory",
+        "b4": "sort & filter",
+        "t3": "Place your bid",
+        "d3": "Each lot shows starting bid, current price, and time remaining.",
+        "t4": "Win & collect",
+        "d4": "When the auction ends, the highest bidder wins. View all <strong>won auctions</strong> in your profile."
+      },
+      "seller": {
+        "t1": "Register / Log in",
+        "d1": "Sign up (free) to create lots.",
+        "t2": "List your treasure",
+        "d2": "Provide <strong>title, starting bid, category & subcategory, start & end date</strong>. Add detailed description and images.",
+        "b1": "starting bid set",
+        "b2": "category · subcategory",
+        "b3": "auction timeline",
+        "t3": "Monitor & engage",
+        "d3": "You’ll see real‑time activity and can edit your lot if needed. Before first bid you may also delete your lot",
+        "t4": "Auction close & settlement",
+        "d4": "When the auction ends, the <strong>highest bidder wins</strong>. You’ll be notified. Your profile dashboard displays all your active and ended auctions."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Frequently Asked Questions",
+      "q1": "Can I edit my auction after it’s live?",
+      "a1": "Minor edits (title, description, images) are possible. While the auction is in pending status, you may edit everything.",
+      "q2": "What categories & subcategories exist?",
+      "a2": "Over 15 subcategories across Paintings, Jewelry, Furniture, Collectibles, and more. Use the dynamic filter to discover all.",
+      "q3": "How do I view my won auctions?",
+      "a3": "In your profile → “My Won Auctions”. You'll also see your statistics and your own auctions.",
+      "q4": "What happens when the auction ends?",
+      "a4": "The highest bidder wins. Both seller and winner gets notified.",
+      "q5": "Can I sort and filter auctions?",
+      "a5": "Absolutely. Order by ending soon or price (low to high). Filter by category, subcategory, price range, and more.",
+      "q6": "Do I need a separate seller account?",
+      "a6": "You can use the same credentials. Once verified, you may both bid and consign from one elegant profile."
+    }
+  },
+
+  "profile": {
+    "welcome": "Welcome,",
+    "email": "Email:",
+    "memberSince": "Member Since:",
+    "auctionsListed": "Auctions Listed:",
+    "bidsPlaced": "Bids Placed:",
+    "myAuctions": "My Auctions",
+    "myWonAuctions": "My Won Auctions",
+    "logout": "Log out"
+  },
+
+  "footer": {
+    "site-map__title": "Site map",
+    "rights": "© Gavel Gallery 2026. All rights reserved.",
+    "terms": "Terms and Conditions",
+    "priv": "Privacy Policy"
+  }
+}

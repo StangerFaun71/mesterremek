@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="ending-soon">
+      <h2 class="ending-soon__title">Ending Soon</h2>
+
+      <div class="ending-soon__grid"></div>
+    </section>
+
+    <template id="auction-card-template">
+      <div class="auction-card">
+        <div class="image-wrapper">
+          <div class="auction-image"></div>
+          <a class="view-btn">
+            <span>View</span>
+            <svg
+              class="arrow"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M5 19L19 5M19 5H8M19 5V16"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <h3 class="auction-title"></h3>
+
+        <p class="bid-label">Current Bid</p>
+        <p class="bid-amount"></p>
+      </div>
+    </template>
+  </body>
+</html>
+
+<style>
+  .auction-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 3rem;
+    width: 100%;
+  }
+
+  .auction-card {
+    display: flex;
+    flex-direction: column;
+    font-family: var(--your-font);
+  }
+
+  .image-wrapper {
+    position: relative;
+    height: 350px;
+    background: #361655;
+  }
+
+  .auction-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .view-btn {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.6rem 1rem;
+    background: #dec99b;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    color: #3c2444;
+  }
+
+  .auction-title {
+    margin-top: 1rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #3c2444;
+  }
+
+  .bid-label {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #6b5642;
+  }
+
+  .bid-amount {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #e643c0;
+  }
+</style>
+
+<script>
+  const testData = [
+    {
+      id: 1,
+      title: "Ancient Vase",
+      image_url: "https://picsum.photos/400/600",
+      current_bid: 30000,
+      currency: "HUF",
+    },
+    {
+      id: 2,
+      title: "Golden Necklace",
+      image_url: "https://picsum.photos/400/601",
+      current_bid: 15000,
+      currency: "HUF",
+    },
+  ];
+  const container = document.querySelector(".ending-soon__grid");
+  const template = document.getElementById("auction-card-template");
+
+  function renderAuctions(container, auctions) {
+    container.innerHTML = "";
+
+    auctions.forEach((a) => {
+      const card = template.content.cloneNode(true);
+
+      card.querySelector(
+        ".auction-image"
+      ).style.backgroundImage = `url(${a.image_url})`;
+      card.querySelector(".auction-title").textContent = a.title;
+      card.querySelector(
+        ".bid-amount"
+      ).textContent = `${a.current_bid} ${a.currency}`;
+      card.querySelector(".view-btn").href = `/auction/${a.id}`;
+
+      container.appendChild(card);
+    });
+  }
+
+  renderAuctions(container, testData);
+</script>

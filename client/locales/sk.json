@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Domov",
+    "auctions": "Gavel Gallery | Aukcie",
+    "auction": "Gavel Gallery | Aukcia",
+    "edit": "Gavel Gallery | Upraviť aukciu",
+    "sell": "Gavel Gallery | Predať",
+    "about": "Gavel Gallery | O nás",
+    "how": "Gavel Gallery | Ako to funguje",
+    "profile": "Gavel Gallery | Profil",
+    "register": "Gavel Gallery | Registrácia",
+    "login": "Gavel Gallery | Prihlásenie"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Vytvor si účet!",
+      "subheading": "Vytvor si účet Gavel Gallery a začni jednoducho nakupovať a predávať.</br>Pridaj sa k rastúcej komunite, kde môžeš pridávať položky, dražiť a sledovať svoju aktivitu na jednom bezpečnom mieste.</br>Registrácia je rýchla a jednoduchá, s okamžitým prístupom ku všetkým funkciám a personalizovanému aukčnému zážitku.",
+      "heading-mobile": "Zaregistruj sa!",
+      "subheading-mobile": "Začni svoju cestu hneď teraz!",
+
+      "login": "Už máš účet? <a class='link' href='login.html'>Prihlásiť sa</a>"
+    },
+    "login": {
+      "heading": "Prihlás sa teraz!",
+      "subheading": "Vitaj späť v Gavel Gallery.</br>Prihlás sa do svojho účtu, spravuj svoje ponuky, sleduj aukcie a draž v reálnom čase.</br>Náš bezpečný systém chráni tvoje údaje a zároveň poskytuje plynulý a spoľahlivý zážitok.",
+      "heading-mobile": "Prihlás sa!",
+      "subheading-mobile": "Pokračuj vo svojej ceste!",
+
+      "register": "Nemáš účet? <a class='link' href='register.html'>Registrácia</a>"
+    },
+    "form": {
+      "firstname": "Meno",
+      "firstname_placeholder": "Ján",
+      "lastname": "Priezvisko",
+      "lastname_placeholder": "Novák",
+      "email": "Email",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Heslo",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Sila hesla: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Slabé",
+      "password_strength_fair": "Priemerné",
+      "password_strength_good": "Dobré",
+      "password_strength_strong": "Silné",
+      "confirm_password": "Potvrdiť heslo",
+      "accept-terms": "Súhlasím s <a class='link' href='#'>Podmienkami používania</a> a <a class='link' href='#'>Zásadami ochrany osobných údajov</a>",
+      "register": "Registrovať",
+      "login": "Prihlásiť sa"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Aukcie",
+    "sell": "Predať",
+    "about": "O nás",
+    "how": "Ako to funguje",
+    "register": "Registrácia",
+    "login": "Prihlásenie"
+  },
+
+  "hero": {
+    "heading": "Aukčný zážitok, ktorému môžeš dôverovať",
+    "subheading": "Odborný tím Gavel Gallery zabezpečí, že tvoje predmety sú v dobrých rukách.<br>Draž alebo predávaj s úplným pokojom.",
+    "cta": "Dražiť teraz",
+    "column": {
+      "front": "Sochy",
+      "top": "Hodinky",
+      "back": "Starožitnosti",
+      "bottom": "a viac"
+    }
+  },
+
+  "index": {
+    "trendy": "Trendové aukcie",
+    "featured": "Odporúčané aukcie"
+  },
+
+  "notification": {
+    "newAuction": "Nová aukcia:",
+    "bidSuccess": "Ponuka úspešne odoslaná!",
+    "intError": "Ponuka musí byť celé číslo!"
+  },
+
+  "auctions": {
+    "title": "Preskúmaj <i>aukcie</i>",
+    "filter": "Filtrovať podľa:",
+    "category": "Kategória",
+    "subcategory": "Podkategória",
+    "price": "Cena",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Vymazať",
+    "active": "Iba aktívne",
+
+    "amount": "Zobrazené: ",
+    "sort": "Zoradiť podľa:",
+    "endingsoon": "Čoskoro končí",
+    "asc": "Cena: nízka → vysoká",
+    "desc": "Cena: vysoká → nízka",
+    "pagination": "Aukcie / Strana:"
+  },
+
+  "auction-card": {
+    "currentbid": "Aktuálna ponuka",
+    "timeRemaining": "Končí za:"
+  },
+
+  "category": {
+    "All": "Všetky",
+    "Art": "Umenie",
+    "Electronics": "Elektronika",
+    "Fashion": "Móda",
+    "Other": "Ostatné"
+  },
+
+  "subcategory": {
+    "All": "Všetky",
+    "Other": "Ostatné",
+
+    "Paintings": "Maľby",
+    "Sculptures": "Sochy",
+    "Prints": "Fotografia",
+
+    "Mobile Phones": "Mobilné telefóny",
+    "PCs": "Počítače",
+    "Cameras": "Fotoaparáty",
+
+    "Jewellery": "Šperky",
+    "Watches": "Hodinky",
+    "Clothings": "Oblečenie",
+
+    "Furnitures": "Nábytok",
+    "Collectibles": "Zberateľské predmety",
+    "Antiques": "Starožitnosti"
+  },
+
+  "timer": {
+    "days": "dni",
+    "hours": "hod",
+    "min": "min",
+    "sec": "sek"
+  },
+
+  "auction": {
+    "pending": "Čakajúca",
+    "active": "Aktívna",
+    "ended": "Ukončená",
+    "view-all-images": "Zobraziť všetko",
+    "description": "Popis",
+    "seller": "(Predajca)",
+    "currentbid": "Aktuálna ponuka:",
+    "placebidlabel": "Zadaj svoju ponuku",
+    "placebid": "Dražiť",
+    "starttime": "Začiatok:",
+    "endtime": "Koniec:",
+    "created": "Vytvorené:",
+    "biddinghistory": "História ponúk",
+    "bids": "ponuky",
+    "nobids": "Zatiaľ žiadne ponuky!",
+    "time": {
+      "ended": "Ukončená",
+      "days": "dni",
+      "hours": "h",
+      "minutes": "minút",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Uprav svoju <i>aukciu</i>",
+    "title_label": "Názov",
+    "description_label": "Popis",
+    "category_label": "Kategória",
+    "subcategory_label": "Podkategória",
+    "starting_bid_label": "Počiatočná ponuka",
+    "start_time_label": "Čas začiatku",
+    "end_time_label": "Čas konca",
+    "images_label": "Obrázky",
+    "images_hint": "Môžeš nahrať až 10 obrázkov. Prvý bude hlavný.",
+    "save_button": "Uložiť zmeny",
+    "delete_button": "Zmazať aukciu"
+  },
+
+  "sell": {
+    "pageTitle": "Vytvor <i>aukciu</i>",
+    "title": "Názov <span class='required'>*</span>",
+    "titlePlaceholder": "Názov tvojej aukcie",
+    "description": "Popis",
+    "descriptionPlaceholder": "Opíš svoju aukciu",
+    "startingBid": "Počiatočná ponuka <span class='required'>*</span>",
+    "category": "Kategória <span class='required'>*</span>",
+    "subcategory": "Podkategória <span class='required'>*</span>",
+    "startTime": "Čas začiatku <span class='required'>*</span>",
+    "endTime": "Čas konca <span class='required'>*</span>",
+    "uploadPrompt": "Presuň obrázky sem alebo klikni pre výber",
+    "uploadLimit": "Až 10 obrázkov (JPG, PNG, GIF, WEBP, max 10MB každý)",
+    "submit": "Zverejniť aukciu",
+    "loading": "Načítava sa...",
+
+    "errEndBeforeStart": "Koniec musí byť po začiatku!",
+    "errNoImg": "Nahraj aspoň jeden obrázok!",
+    "errOversizeImg": "Jeden alebo viac obrázkov presahuje 10 MB!",
+    "errMaxImg": "Maximálne 10 obrázkov!"
+  },
+
+  "about": {
+    "title": "Dedičstvo <i>prepracované</i><br/>pre moderného zberateľa",
+    "sub": "Gavel Gallery spája predávajúcich a kupujúcich cez jednoduchú a transparentnú platformu. Naším cieľom je sprístupniť aukcie každému.",
+    "team": {
+      "title": "Tím",
+      "sub": "TVORCOVIA VÝNIMOČNÉHO",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Vedie dizajn a tvorí intuitívne rozhranie.",
+      "member2title": "Backend",
+      "member2desc": "Vyvíja bezpečné a škálovateľné systémy.",
+      "member3title": "Dáta & dokumentácia",
+      "member3desc": "Spravuje dáta a dokumentáciu."
+    },
+    "values": {
+      "title": "Štandard Gavel Gallery",
+      "sub": "BEZKOMPROMISNÁ KVALITA",
+      "value1title": "Starodávna múdrosť",
+      "value1desc": "Nadčasová skúsenosť pri každej aukcii.",
+      "value2title": "Moderná čistota",
+      "value2desc": "Jednoduchá a prehľadná platforma.",
+      "value3title": "Absolútna diskrétnosť",
+      "value3desc": "Bezpečnosť a súkromie garantované."
+    },
+
+    "cta": {
+      "title": "Draž jednoducho.",
+      "sub": "Pridaj sa k medzinárodnej komunite.",
+      "auctions": "Preskúmať aukcie",
+      "register": "Stať sa členom"
+    }
+  },
+
+  "how": {
+    "title": "Ako aukcia <i>prebieha</i></br>v jednoduchých krokoch",
+    "sub": "Jasný proces od začiatku po koniec. Nákup aj predaj je jednoduchý a bezpečný.",
+    "process": {
+      "title1": "Pre kupujúcich",
+      "sub1": "Objavuj a draž",
+      "title2": "Pre predajcov",
+      "sub2": "Zverejni a predaj",
+      "buyer": {
+        "t1": "Registrácia / Prihlásenie",
+        "d1": "Bezplatná registrácia na draženie.",
+        "b1": "bezpečné overenie",
+        "t2": "Presné vyhľadávanie",
+        "d2": "Prehliadaj a filtruj kategórie.",
+        "b2": "kategórie",
+        "b3": "podkategória",
+        "b4": "triedenie a filter",
+        "t3": "Zadaj ponuku",
+        "d3": "Sleduj cenu a čas.",
+        "t4": "Vyhraj",
+        "d4": "Najvyššia ponuka vyhráva."
+      },
+      "seller": {
+        "t1": "Registrácia / Prihlásenie",
+        "d1": "Bezplatné vytvorenie aukcií.",
+        "t2": "Vytvor ponuku",
+        "d2": "Pridaj detaily a obrázky.",
+        "b1": "počiatočná cena",
+        "b2": "kategória · podkategória",
+        "b3": "časový priebeh",
+        "t3": "Správa",
+        "d3": "Sleduj aktivitu v reálnom čase.",
+        "t4": "Ukončenie",
+        "d4": "Najvyššia ponuka vyhráva."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Často kladené otázky",
+      "q1": "Môžem upraviť aukciu?",
+      "a1": "Áno, menšie úpravy sú možné.",
+      "q2": "Aké kategórie existujú?",
+      "a2": "Viac ako 15 podkategórií.",
+      "q3": "Kde vidím výhry?",
+      "a3": "V profile → „Vyhrané aukcie“.",
+      "q4": "Čo sa stane na konci?",
+      "a4": "Vyhráva najvyššia ponuka.",
+      "q5": "Sú filtre?",
+      "a5": "Áno, podľa ceny a kategórie.",
+      "q6": "Potrebujem dva účty?",
+      "a6": "Nie, stačí jeden."
+    }
+  },
+
+  "profile": {
+    "welcome": "Vitaj,",
+    "email": "Email:",
+    "memberSince": "Člen od:",
+    "auctionsListed": "Vytvorené aukcie:",
+    "bidsPlaced": "Zadané ponuky:",
+    "myAuctions": "Moje aukcie",
+    "myWonAuctions": "Vyhrané aukcie",
+    "logout": "Odhlásiť sa"
+  },
+
+  "footer": {
+    "site-map__title": "Mapa stránky",
+    "rights": "© Gavel Gallery 2026. Všetky práva vyhradené.",
+    "terms": "Podmienky používania",
+    "priv": "Ochrana súkromia"
+  }
+}

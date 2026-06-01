@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Início",
+    "auctions": "Gavel Gallery | Leilões",
+    "auction": "Gavel Gallery | Leilão",
+    "edit": "Gavel Gallery | Editar leilão",
+    "sell": "Gavel Gallery | Vender",
+    "about": "Gavel Gallery | Sobre nós",
+    "how": "Gavel Gallery | Como funciona",
+    "profile": "Gavel Gallery | Perfil",
+    "register": "Gavel Gallery | Registo",
+    "login": "Gavel Gallery | Iniciar sessão"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Cria a tua conta!",
+      "subheading": "Cria a tua conta Gavel Gallery e começa a comprar e vender com facilidade.</br>Junta-te a uma comunidade em crescimento onde podes publicar itens, licitar e acompanhar a tua atividade num único espaço seguro.</br>O registo é rápido e simples, com acesso imediato a todas as funcionalidades e uma experiência de leilão personalizada.",
+      "heading-mobile": "Regista-te já!",
+      "subheading-mobile": "Começa já a tua jornada!",
+
+      "login": "Já tens conta? <a class='link' href='login.html'>Iniciar sessão</a>"
+    },
+    "login": {
+      "heading": "Inicia sessão agora!",
+      "subheading": "Bem-vindo de volta à Gavel Gallery.</br>Inicia sessão para aceder à tua conta, gerir os teus anúncios, seguir leilões e licitar em tempo real.</br>O nosso sistema seguro protege os teus dados enquanto garante uma experiência fluida e fiável.",
+      "heading-mobile": "Iniciar sessão!",
+      "subheading-mobile": "Continua a tua jornada!",
+
+      "register": "Não tens conta? <a class='link' href='register.html'>Registar</a>"
+    },
+    "form": {
+      "firstname": "Nome",
+      "firstname_placeholder": "João",
+      "lastname": "Apelido",
+      "lastname_placeholder": "Silva",
+      "email": "Email",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Palavra-passe",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Força da palavra-passe: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Fraca",
+      "password_strength_fair": "Razoável",
+      "password_strength_good": "Boa",
+      "password_strength_strong": "Forte",
+      "confirm_password": "Confirmar palavra-passe",
+      "accept-terms": "Aceito os <a class='link' href='#'>Termos e Condições</a> e a <a class='link' href='#'>Política de Privacidade</a>",
+      "register": "Registar",
+      "login": "Iniciar sessão"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Leilões",
+    "sell": "Vender",
+    "about": "Sobre",
+    "how": "Como funciona",
+    "register": "Registo",
+    "login": "Iniciar sessão"
+  },
+
+  "hero": {
+    "heading": "Uma experiência de leilão em que podes confiar",
+    "subheading": "A equipa especializada da Gavel Gallery garante que os teus bens estão em boas mãos.<br>Licia ou vende com total tranquilidade.",
+    "cta": "Licitar agora",
+    "column": {
+      "front": "Esculturas",
+      "top": "Relógios",
+      "back": "Antiguidades",
+      "bottom": "e mais"
+    }
+  },
+
+  "index": {
+    "trendy": "Leilões em destaque",
+    "featured": "Leilões recomendados"
+  },
+
+  "notification": {
+    "newAuction": "Novo leilão:",
+    "bidSuccess": "Licitação efetuada!",
+    "intError": "A licitação deve ser um número inteiro!"
+  },
+
+  "auctions": {
+    "title": "Explora <i>leilões</i>",
+    "filter": "Filtrar por:",
+    "category": "Categoria",
+    "subcategory": "Subcategoria",
+    "price": "Preço",
+    "min": "Mín",
+    "max": "Máx",
+    "clear": "Limpar",
+    "active": "Apenas ativos",
+
+    "amount": "A mostrar: ",
+    "sort": "Ordenar por:",
+    "endingsoon": "Termina em breve",
+    "asc": "Preço: baixo → alto",
+    "desc": "Preço: alto → baixo",
+    "pagination": "Leilões / Página:"
+  },
+
+  "auction-card": {
+    "currentbid": "Licitação atual",
+    "timeRemaining": "Termina em:"
+  },
+
+  "category": {
+    "All": "Todas",
+    "Art": "Arte",
+    "Electronics": "Eletrónica",
+    "Fashion": "Moda",
+    "Other": "Outros"
+  },
+
+  "subcategory": {
+    "All": "Todas",
+    "Other": "Outros",
+
+    "Paintings": "Pinturas",
+    "Sculptures": "Esculturas",
+    "Prints": "Fotografia",
+
+    "Mobile Phones": "Telemóveis",
+    "PCs": "Computadores",
+    "Cameras": "Câmaras",
+
+    "Jewellery": "Joalharia",
+    "Watches": "Relógios",
+    "Clothings": "Roupas",
+
+    "Furnitures": "Mobiliário",
+    "Collectibles": "Colecionáveis",
+    "Antiques": "Antiguidades"
+  },
+
+  "timer": {
+    "days": "dias",
+    "hours": "horas",
+    "min": "min",
+    "sec": "seg"
+  },
+
+  "auction": {
+    "pending": "Pendente",
+    "active": "Ativo",
+    "ended": "Terminado",
+    "view-all-images": "Ver tudo",
+    "description": "Descrição",
+    "seller": "(Vendedor)",
+    "currentbid": "Licitação atual:",
+    "placebidlabel": "Faz a tua licitação",
+    "placebid": "Licitar",
+    "starttime": "Início:",
+    "endtime": "Fim:",
+    "created": "Criado:",
+    "biddinghistory": "Histórico de licitações",
+    "bids": "licitações",
+    "nobids": "Ainda sem licitações!",
+    "time": {
+      "ended": "Terminado",
+      "days": "dias",
+      "hours": "h",
+      "minutes": "minutos",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Edita o teu <i>leilão</i>",
+    "title_label": "Título",
+    "description_label": "Descrição",
+    "category_label": "Categoria",
+    "subcategory_label": "Subcategoria",
+    "starting_bid_label": "Licitação inicial",
+    "start_time_label": "Hora de início",
+    "end_time_label": "Hora de fim",
+    "images_label": "Imagens",
+    "images_hint": "Podes carregar até 10 imagens. A primeira será a principal.",
+    "save_button": "Guardar alterações",
+    "delete_button": "Eliminar leilão"
+  },
+
+  "sell": {
+    "pageTitle": "Cria um <i>leilão</i>",
+    "title": "Título <span class='required'>*</span>",
+    "titlePlaceholder": "Título do teu leilão",
+    "description": "Descrição",
+    "descriptionPlaceholder": "Descreve o teu leilão",
+    "startingBid": "Licitação inicial <span class='required'>*</span>",
+    "category": "Categoria <span class='required'>*</span>",
+    "subcategory": "Subcategoria <span class='required'>*</span>",
+    "startTime": "Hora de início <span class='required'>*</span>",
+    "endTime": "Hora de fim <span class='required'>*</span>",
+    "uploadPrompt": "Arrasta imagens aqui ou clica para escolher",
+    "uploadLimit": "Até 10 imagens (JPG, PNG, GIF, WEBP, máx. 10MB cada)",
+    "submit": "Publicar leilão",
+    "loading": "A carregar...",
+
+    "errEndBeforeStart": "O fim tem de ser depois do início!",
+    "errNoImg": "Envia pelo menos uma imagem!",
+    "errOversizeImg": "Uma ou mais imagens excedem 10 MB!",
+    "errMaxImg": "Máximo de 10 imagens!"
+  },
+
+  "about": {
+    "title": "Um legado <i>reinventado</i><br/>para o colecionador moderno",
+    "sub": "A Gavel Gallery liga vendedores e compradores através de uma plataforma simples e transparente. O nosso objetivo é tornar os leilões acessíveis a todos.",
+    "team": {
+      "title": "A equipa",
+      "sub": "CRIADORES DO EXTRAORDINÁRIO",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Lidera o design e cria interfaces intuitivas.",
+      "member2title": "Backend",
+      "member2desc": "Desenvolve sistemas seguros e escaláveis.",
+      "member3title": "Dados & Documentação",
+      "member3desc": "Gere dados e documentação clara."
+    },
+    "values": {
+      "title": "O padrão Gavel Gallery",
+      "sub": "EXCELÊNCIA SEM COMPROMISSOS",
+      "value1title": "Sabedoria antiga",
+      "value1desc": "Experiência intemporal em cada leilão.",
+      "value2title": "Clareza moderna",
+      "value2desc": "Plataforma simples e intuitiva.",
+      "value3title": "Discrição total",
+      "value3desc": "Privacidade e segurança garantidas."
+    },
+
+    "cta": {
+      "title": "Licita com facilidade.",
+      "sub": "Junta-te a uma comunidade internacional.",
+      "auctions": "Explorar leilões",
+      "register": "Tornar-se membro"
+    }
+  },
+
+  "how": {
+    "title": "Como o leilão <i>funciona</i></br>em passos simples",
+    "sub": "Um processo claro do início ao fim. Comprar e vender nunca foi tão simples e seguro.",
+    "process": {
+      "title1": "Para compradores",
+      "sub1": "Explorar e licitar",
+      "title2": "Para vendedores",
+      "sub2": "Expor e vender",
+      "buyer": {
+        "t1": "Registar / Iniciar sessão",
+        "d1": "Registo gratuito para licitar.",
+        "b1": "verificação segura",
+        "t2": "Pesquisa precisa",
+        "d2": "Explora categorias e filtros.",
+        "b2": "categorias",
+        "b3": "subcategoria",
+        "b4": "ordenar e filtrar",
+        "t3": "Fazer licitação",
+        "d3": "Ver preço e tempo restante.",
+        "t4": "Vencer",
+        "d4": "A licitação mais alta ganha."
+      },
+      "seller": {
+        "t1": "Registar / Iniciar sessão",
+        "d1": "Registo gratuito para vender.",
+        "t2": "Publicar item",
+        "d2": "Adicionar detalhes e imagens.",
+        "b1": "preço inicial",
+        "b2": "categoria · subcategoria",
+        "b3": "duração",
+        "t3": "Gerir",
+        "d3": "Acompanhar atividade em tempo real.",
+        "t4": "Encerramento",
+        "d4": "A licitação mais alta ganha."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Perguntas frequentes",
+      "q1": "Posso editar o leilão?",
+      "a1": "Sim, pequenas alterações são possíveis.",
+      "q2": "Que categorias existem?",
+      "a2": "Mais de 15 subcategorias.",
+      "q3": "Onde vejo os ganhos?",
+      "a3": "No perfil → “Ganhaste”.",
+      "q4": "O que acontece no fim?",
+      "a4": "A maior licitação vence.",
+      "q5": "Há filtros?",
+      "a5": "Sim, por preço e categoria.",
+      "q6": "Preciso de duas contas?",
+      "a6": "Não, uma basta."
+    }
+  },
+
+  "profile": {
+    "welcome": "Bem-vindo,",
+    "email": "Email:",
+    "memberSince": "Membro desde:",
+    "auctionsListed": "Leilões criados:",
+    "bidsPlaced": "Licitações feitas:",
+    "myAuctions": "Os meus leilões",
+    "myWonAuctions": "Leilões ganhos",
+    "logout": "Terminar sessão"
+  },
+
+  "footer": {
+    "site-map__title": "Mapa do site",
+    "rights": "© Gavel Gallery 2026. Todos os direitos reservados.",
+    "terms": "Termos e condições",
+    "priv": "Privacidade"
+  }
+}

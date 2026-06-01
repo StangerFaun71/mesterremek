@@ -1,0 +1,84 @@
+.index-auctions {
+  position: relative;
+  margin-block: 2.5rem 10rem;
+  padding-block: 3.5rem;
+
+  & .index-auctions__title {
+    margin-block-end: 5rem;
+    font-size: 2.25rem;
+    font-family: "Playfair", serif;
+    font-weight: 900;
+    text-align: center;
+    color: var(--clr-accent-dark);
+  }
+
+  & .index-auctions__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4rem;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: var(--clr-accent-dark) var(--clr-main-dark);
+
+    & > * {
+      scroll-snap-align: start;
+    }
+  }
+  &:first-child {
+    margin-block-end: 5rem;
+  }
+
+  &::before {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: calc(0px - (var(--body-padding-calc) + var(--body-padding)));
+    inline-size: calc(100dvw - var(--scrollbar-inline-size));
+    block-size: 100%;
+
+    background-color: var(--clr-brand);
+    opacity: 0.1;
+  }
+}
+
+/*  */
+
+.auction-card {
+  display: block;
+
+  inline-size: 100%;
+  min-inline-size: 15rem;
+
+  & .auction-card__image-wrapper {
+    block-size: auto;
+    filter: none;
+    box-shadow: 0rem 0.5rem 1rem rgba(0, 0, 0, 0.25);
+    & .auction-card__image {
+      clip-path: none;
+    }
+  }
+
+  & .auction-card__description {
+    padding-block: 1.5rem;
+
+    & .auction-card__title {
+      block-size: 5rem;
+    }
+
+    & .auction-card__info {
+      display: block;
+    }
+
+    & .auction-card__bid-amount {
+      max-inline-size: 100%;
+    }
+  }
+
+  @media (max-width: 500px) {
+    min-inline-size: calc(
+      100dvw - var(--scrollbar-inline-size) - var(--body-padding) * 2
+    );
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Főoldal",
+    "auctions": "Gavel Gallery | Aukciók",
+    "auction": "Gavel Gallery | Aukció",
+    "edit": "Gavel Gallery | Aukció szerkesztése",
+    "sell": "Gavel Gallery | Eladás",
+    "about": "Gavel Gallery | Rólunk",
+    "how": "Gavel Gallery | Hogyan működik",
+    "profile": "Gavel Gallery | Profil",
+    "register": "Gavel Gallery | Regisztráció",
+    "login": "Gavel Gallery | Bejelentkezés"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Hozd létre fiókodat!",
+      "subheading": "Hozd létre Gavel Gallery fiókodat, és kezdd el az egyszerű vásárlást és eladást!</br>Csatlakozz egy folyamatosan bővülő közösséghez, ahol feltölthetsz tárgyakat, licitálhatsz és követheted aktivitásodat egy biztonságos helyen.</br>A regisztráció gyors és egyszerű, azonnali hozzáférést ad minden funkcióhoz és egy személyre szabott aukciós élményhez.",
+      "heading-mobile": "Regisztrálj most!",
+      "subheading-mobile": "Kezdd el most az utadat!",
+
+      "login": "Már van fiókod? <a class='link' href='login.html'>Bejelentkezés</a>"
+    },
+    "login": {
+      "heading": "Jelentkezz be most!",
+      "subheading": "Üdv újra a Gavel Gallery-n.</br>Jelentkezz be, hogy elérd fiókodat, kezeld hirdetéseidet, kövesd az aukciókat és licitálj valós időben.</br>Biztonságos rendszerünk garantálja adataid védelmét, miközben zökkenőmentes aukciós élményt nyújt.",
+      "heading-mobile": "Jelentkezz be!",
+      "subheading-mobile": "Folytasd az utadat most!",
+
+      "register": "Nincs még fiókod? <a class='link' href='register.html'>Regisztráció</a>"
+    },
+    "form": {
+      "firstname": "Keresztnév",
+      "firstname_placeholder": "János",
+      "lastname": "Vezetéknév",
+      "lastname_placeholder": "Kovács",
+      "email": "Email",
+      "email_placeholder": "kovacsjanos@gmail.com",
+      "password": "Jelszó",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Jelszó erőssége: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Gyenge",
+      "password_strength_fair": "Közepes",
+      "password_strength_good": "Jó",
+      "password_strength_strong": "Erős",
+      "confirm_password": "Jelszó megerősítése",
+      "accept-terms": "Elfogadom a <a class='link' href='#'>Felhasználási feltételeket</a> és az <a class='link' href='#'>Adatvédelmi szabályzatot</a>",
+      "register": "Regisztráció",
+      "login": "Bejelentkezés"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Aukciók",
+    "sell": "Eladás",
+    "about": "Rólunk",
+    "how": "Hogyan működik",
+    "register": "Regisztráció",
+    "login": "Belépés"
+  },
+
+  "hero": {
+    "heading": "Egy aukciós élmény, amiben megbízhatsz",
+    "subheading": "A Gavel Gallery szakértő csapata biztosítja, hogy az értékeid jó kezekben legyenek.<br>Licitálj vagy add el tárgyaid teljes biztonságban!",
+    "cta": "Licitálj most",
+    "column": {
+      "front": "Szobrok",
+      "top": "Órák",
+      "back": "Antik tárgyak",
+      "bottom": "és még több"
+    }
+  },
+
+  "index": {
+    "trendy": "Felkapott aukciók",
+    "featured": "Kiemelt aukciók"
+  },
+
+  "notification": {
+    "newAuction": "Új aukció:",
+    "bidSuccess": "Licit sikeres!",
+    "intError": "A licit egész szám legyen!"
+  },
+
+  "auctions": {
+    "title": "Fedezd fel az <i>aukciókat</i>",
+    "filter": "Szűrés:",
+    "category": "Kategória",
+    "subcategory": "Alkategória",
+    "price": "Ár",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Törlés",
+    "active": "Csak aktív",
+
+    "amount": "Megjelenítve: ",
+    "sort": "Rendezés:",
+    "endingsoon": "Hamarosan zárul",
+    "asc": "Ár: alacsony → magas",
+    "desc": "Ár: magas → alacsony",
+    "pagination": "Aukciók / Oldal:"
+  },
+
+  "auction-card": {
+    "currentbid": "Jelenlegi licit",
+    "timeRemaining": "Hátralévő idő:"
+  },
+
+  "category": {
+    "All": "Összes",
+    "Art": "Művészet",
+    "Electronics": "Elektronika",
+    "Fashion": "Divat",
+    "Other": "Egyéb"
+  },
+
+  "subcategory": {
+    "All": "Összes",
+    "Other": "Egyéb",
+
+    "Paintings": "Festmények",
+    "Sculptures": "Szobrok",
+    "Prints": "Nyomtatványok",
+
+    "Mobile Phones": "Mobiltelefonok",
+    "PCs": "Számítógépek",
+    "Cameras": "Fényképezőgépek",
+
+    "Jewellery": "Ékszerek",
+    "Watches": "Órák",
+    "Clothings": "Ruházat",
+
+    "Furnitures": "Bútorok",
+    "Collectibles": "Gyűjthető tárgyak",
+    "Antiques": "Antik tárgyak"
+  },
+
+  "timer": {
+    "days": "nap",
+    "hours": "óra",
+    "min": "perc",
+    "sec": "mp"
+  },
+
+  "auction": {
+    "pending": "Függőben",
+    "active": "Aktív",
+    "ended": "Lezárult",
+    "view-all-images": "Összes megtekintése",
+    "description": "Leírás",
+    "seller": "(Eladó)",
+    "currentbid": "Jelenlegi licit:",
+    "placebidlabel": "Add meg a licited",
+    "placebid": "Licitálás",
+    "starttime": "Kezdés:",
+    "endtime": "Vége:",
+    "created": "Létrehozva:",
+    "biddinghistory": "Licit történet",
+    "bids": "licit",
+    "nobids": "Még nincs licit!",
+    "time": {
+      "ended": "Lezárult",
+      "days": "nap",
+      "hours": "ó",
+      "minutes": "perc",
+      "minutes_short": "p"
+    }
+  },
+
+  "edit": {
+    "title": "Szerkeszd az <i>aukciódat</i>",
+    "title_label": "Cím",
+    "description_label": "Leírás",
+    "category_label": "Kategória",
+    "subcategory_label": "Alkategória",
+    "starting_bid_label": "Kezdő licit",
+    "start_time_label": "Kezdés ideje",
+    "end_time_label": "Befejezés ideje",
+    "images_label": "Képek",
+    "images_hint": "Legfeljebb 10 kép tölthető fel. Az első lesz a fő kép.",
+    "save_button": "Mentés",
+    "delete_button": "Aukció törlése"
+  },
+
+  "sell": {
+    "pageTitle": "Hozz létre egy <i>aukciót</i>",
+    "title": "Cím <span class='required'>*</span>",
+    "titlePlaceholder": "Az aukció címe",
+    "description": "Leírás",
+    "descriptionPlaceholder": "Írd le az aukciót",
+    "startingBid": "Kezdő licit <span class='required'>*</span>",
+    "category": "Kategória <span class='required'>*</span>",
+    "subcategory": "Alkategória <span class='required'>*</span>",
+    "startTime": "Kezdés ideje <span class='required'>*</span>",
+    "endTime": "Befejezés ideje <span class='required'>*</span>",
+    "uploadPrompt": "Húzd ide a képeket vagy kattints a feltöltéshez",
+    "uploadLimit": "Max. 10 kép (JPG, PNG, GIF, WEBP, max 10MB/kép)",
+    "submit": "Aukció feltöltése",
+    "loading": "Betöltés...",
+
+    "errEndBeforeStart": "A befejezés ideje a kezdés után kell legyen!",
+    "errNoImg": "Legalább egy képet tölts fel!",
+    "errOversizeImg": "Egy vagy több kép túl nagy (10 MB felett)!",
+    "errMaxImg": "Maximum 10 kép tölthető fel!"
+  },
+
+  "about": {
+    "title": "Egy örökség <i>újragondolva</i><br/>a modern gyűjtőknek",
+    "sub": "Modern online platformként a Gavel Gallery összeköti az eladókat és vevőket egy könnyen használható, átlátható felületen. Célunk, hogy az aukciózás mindenki számára elérhető legyen, legyen szó ritka tárgyakról, műalkotásokról vagy mindennapi értékekről. A felhasználók regisztráció nélkül is böngészhetnek, és szűrhetnek kategória, ár vagy állapot szerint. Platformunk a biztonságra és megbízhatóságra épül, miközben folyamatosan fejlődik. A Gavel Gallery több mint piactér: egy közösség, ahol az érték és az érdeklődés találkozik.",
+    "team": {
+      "title": "Ismerd meg a csapatot",
+      "sub": "A KÜLÖNLEGES MEGALKOTÓI",
+      "member1title": "Vezetés & Frontend",
+      "member1desc": "A dizájn vezetése és intuitív felhasználói felületek fejlesztése.",
+      "member2title": "Backend",
+      "member2desc": "Biztonságos és skálázható szerver- és API-rendszerek fejlesztése.",
+      "member3title": "Adat & Dokumentáció",
+      "member3desc": "Adatrendszerek kezelése és világos dokumentáció készítése."
+    },
+    "values": {
+      "title": "A Gavel Gallery szintje",
+      "sub": "KOMPROMISSZUMMENTES MINŐSÉG",
+      "value1title": "Antik bölcsesség",
+      "value1desc": "Időtálló szakértelem minden aukció mögött, hagyomány és piaci tudás ötvözésével.",
+      "value2title": "Modern tisztaság",
+      "value2desc": "Letisztult, átlátható platform okos szűrőkkel és könnyű navigációval.",
+      "value3title": "Teljes diszkréció",
+      "value3desc": "Adatvédelem és biztonság minden tranzakció és interakció során."
+    },
+
+    "cta": {
+      "title": "Licitálj könnyedén most.",
+      "sub": "Csatlakozz nemzetközi gyűjtői közösségünkhöz.",
+      "auctions": "Aukciók böngészése",
+      "register": "Taggá válok"
+    }
+  },
+
+  "how": {
+    "title": "Hogyan <i>zajlik</i> az aukció</br>egyszerű lépésekben",
+    "sub": "Precíz folyamat: kalapácstól a galériáig.</br>Platformunk egyszerűvé, biztonságossá és hatékonnyá teszi az aukciós adásvételt. Kezdd fiók létrehozásával, majd fedezz fel egyedi tételeket, vagy hirdesd meg sajátjaid pár lépésben. Az eladók könnyen feltölthetnek adatokat és képeket, a vevők pedig böngészhetnek, licitálhatnak és valós időben követhetik az aukciókat. Átlátható árak, élő frissítések és gördülékeny folyamat az elejétől a végéig – minden a magabiztos és kontrollált élményért készült.",
+    "process": {
+      "title1": "Vevőknek",
+      "sub1": "Böngéssz és licitálj",
+      "title2": "Eladóknak",
+      "sub2": "Mutasd be és add el könnyen",
+      "buyer": {
+        "t1": "Regisztráció / Belépés",
+        "d1": "Regisztrálj (ingyen) exkluzív tételek licitálásához.",
+        "b1": "biztonságos ellenőrzés",
+        "t2": "Precíz böngészés",
+        "d2": "Fedezz fel több kategóriát és alkategóriát: művészet, antik, bútor, ékszer és más. Szűrj és rendezz lejárat vagy ár szerint.",
+        "b2": "kategóriák",
+        "b3": "alkategória",
+        "b4": "rendezés és szűrés",
+        "t3": "Tedd meg az ajánlatod",
+        "d3": "Minden tételnél látható a kezdő licit, aktuális ár és hátralévő idő.",
+        "t4": "Nyerj és vedd át",
+        "d4": "Az aukció végén a legmagasabb licit nyer. Profilodban lásd az összes <strong>megnyert aukciót</strong>."
+      },
+      "seller": {
+        "t1": "Regisztráció / Belépés",
+        "d1": "Regisztrálj (ingyen) tételek létrehozásához.",
+        "t2": "Hirdesd meg kincsed",
+        "d2": "Add meg a <strong>címet, kezdő licitet, kategóriát és alkategóriát, kezdő és záró dátumot</strong>. Adj részletes leírást és képeket.",
+        "b1": "kezdő licit beállítva",
+        "b2": "kategória · alkategória",
+        "b3": "aukció idővonal",
+        "t3": "Figyeld és kezeld",
+        "d3": "Valós idejű aktivitást látsz, és szükség esetén szerkesztheted a tételt. Az első licit előtt törölheted is",
+        "t4": "Lezárás és elszámolás",
+        "d4": "Az aukció végén a <strong>legmagasabb licit nyer</strong>. Értesítést kapsz. A profilod mutatja az aktív és lezárt aukciókat."
+      }
+    },
+    "faq": {
+      "title": "GYIK",
+      "sub": "Gyakran Ismételt Kérdések",
+      "q1": "Szerkeszthetem az aukciót élőben?",
+      "a1": "Kisebb módosítások (cím, leírás, képek) lehetségesek. Függő állapotban minden szerkeszthető.",
+      "q2": "Milyen kategóriák és alkategóriák vannak?",
+      "a2": "Több mint 15 alkategória festmények, ékszerek, bútorok, gyűjtemények és mások között. Használd a dinamikus szűrőt.",
+      "q3": "Hol látom a megnyert aukcióimat?",
+      "a3": "Profilodban → „Megnyert aukcióim”. Itt látod statisztikáid és saját aukcióid is.",
+      "q4": "Mi történik az aukció végén?",
+      "a4": "A legmagasabb licit nyer. Az eladó és a nyertes is értesítést kap.",
+      "q5": "Lehet rendezni és szűrni?",
+      "a5": "Természetesen. Rendezés lejárat vagy ár szerint (növekvő). Szűrés kategória, alkategória, ár és más alapján.",
+      "q6": "Kell külön eladói fiók?",
+      "a6": "Ugyanazt a fiókot használhatod. Ellenőrzés után egy profilból licitálhatsz és eladhatsz."
+    }
+  },
+
+  "profile": {
+    "welcome": "Üdvözlünk,",
+    "email": "Email:",
+    "memberSince": "Regisztráció ideje:",
+    "auctionsListed": "Meghirdetett aukciók:",
+    "bidsPlaced": "Licitek száma:",
+    "myAuctions": "Aukcióim",
+    "myWonAuctions": "Megnyert aukcióim",
+    "logout": "Kijelentkezés"
+  },
+
+  "footer": {
+    "site-map__title": "Oldaltérkép",
+    "rights": "© Gavel Gallery 2026. Minden jog fenntartva.",
+    "terms": "Felhasználási feltételek",
+    "priv": "Adatvédelmi irányelvek"
+  }
+}

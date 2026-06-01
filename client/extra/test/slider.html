@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="price-range-selector">
+      <div class="price-inputs">
+        <div class="price-input-group">
+          <label for="minPrice">Min</label>
+          <input
+            type="number"
+            id="minPrice"
+            name="minPrice"
+            min="100"
+            max="300000"
+            step="100"
+            placeholder="100"
+            value="100"
+          />
+          <span class="currency">HUF</span>
+        </div>
+
+        <div class="separator">–</div>
+
+        <div class="price-input-group">
+          <label for="maxPrice">Max</label>
+          <input
+            type="number"
+            id="maxPrice"
+            name="maxPrice"
+            min="100"
+            max="300000"
+            step="100"
+            placeholder="300000"
+            value="300000"
+          />
+          <span class="currency">HUF</span>
+        </div>
+
+        <button id="anyPrice" class="any-button">Any</button>
+      </div>
+
+      <div class="slider-container">
+        <div class="slider-track">
+          <div class="slider-progress"></div>
+          <input
+            type="range"
+            id="minSlider"
+            min="100"
+            max="300000"
+            step="100"
+            value="100"
+            class="slider-min"
+          />
+          <input
+            type="range"
+            id="maxSlider"
+            min="100"
+            max="300000"
+            step="100"
+            value="300000"
+            class="slider-max"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+<style>
+  .price-range-selector {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+
+  .price-input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .price-input-group label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+  }
+
+  .price-inputs input[type="number"] {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .price-input-group .currency {
+    position: absolute;
+    right: 12px;
+    top: 32px;
+    color: #666;
+    font-size: 14px;
+  }
+
+  .price-input-group {
+    position: relative;
+  }
+
+  .separator {
+    font-size: 20px;
+    color: #666;
+    margin-top: 8px;
+  }
+
+  .any-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+    align-self: flex-end;
+    margin-top: 20px;
+  }
+
+  .any-button:hover {
+    background: #0056b3;
+  }
+
+  .slider-container {
+    position: relative;
+    height: 40px;
+  }
+
+  .slider-track {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #e0e0e0;
+    border-radius: 2px;
+    transform: translateY(-50%);
+  }
+
+  .slider-progress {
+    position: absolute;
+    height: 4px;
+    background: #007bff;
+    border-radius: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .slider-container input[type="range"] {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 0;
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    pointer-events: none;
+  }
+
+  .slider-container input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    background: #007bff;
+    border-radius: 50%;
+    cursor: pointer;
+    pointer-events: all;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  .slider-container input[type="range"]::-moz-range-thumb {
+    height: 20px;
+    width: 20px;
+    background: #007bff;
+    border-radius: 50%;
+    cursor: pointer;
+    pointer-events: all;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  .price-inputs input[type="number"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const minPriceInput = document.getElementById("minPrice");
+    const maxPriceInput = document.getElementById("maxPrice");
+    const minSlider = document.getElementById("minSlider");
+    const maxSlider = document.getElementById("maxSlider");
+    const anyButton = document.getElementById("anyPrice");
+    const sliderProgress = document.querySelector(".slider-progress");
+
+    const minRange = 100;
+    const maxRange = 300000;
+
+    // Update slider progress bar
+    function updateProgress() {
+      const min = parseInt(minSlider.value);
+      const max = parseInt(maxSlider.value);
+      const percent1 = ((min - minRange) / (maxRange - minRange)) * 100;
+      const percent2 = ((max - minRange) / (maxRange - minRange)) * 100;
+
+      sliderProgress.style.left = percent1 + "%";
+      sliderProgress.style.right = 100 - percent2 + "%";
+    }
+
+    // Sync input with slider
+    minPriceInput.addEventListener("input", function () {
+      let value = parseInt(this.value);
+
+      // Validate range
+      if (value < minRange) value = minRange;
+      if (value > maxRange) value = maxRange;
+      if (value > parseInt(maxPriceInput.value))
+        value = parseInt(maxPriceInput.value);
+
+      this.value = value;
+      minSlider.value = value;
+      updateProgress();
+    });
+
+    maxPriceInput.addEventListener("input", function () {
+      let value = parseInt(this.value);
+
+      // Validate range
+      if (value < minRange) value = minRange;
+      if (value > maxRange) value = maxRange;
+      if (value < parseInt(minPriceInput.value))
+        value = parseInt(minPriceInput.value);
+
+      this.value = value;
+      maxSlider.value = value;
+      updateProgress();
+    });
+
+    // Sync slider with input
+    minSlider.addEventListener("input", function () {
+      let value = parseInt(this.value);
+
+      if (value > parseInt(maxSlider.value)) {
+        value = parseInt(maxSlider.value);
+        this.value = value;
+      }
+
+      minPriceInput.value = value;
+      updateProgress();
+    });
+
+    maxSlider.addEventListener("input", function () {
+      let value = parseInt(this.value);
+
+      if (value < parseInt(minSlider.value)) {
+        value = parseInt(minSlider.value);
+        this.value = value;
+      }
+
+      maxPriceInput.value = value;
+      updateProgress();
+    });
+
+    // "Any" button functionality
+    anyButton.addEventListener("click", function () {
+      minPriceInput.value = "";
+      maxPriceInput.value = "";
+      minSlider.value = minRange;
+      maxSlider.value = maxRange;
+      updateProgress();
+    });
+
+    // Initialize progress bar
+    updateProgress();
+  });
+</script>

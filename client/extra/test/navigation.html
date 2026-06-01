@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Navbar</title>
+    <style>
+      :root {
+        --primary-color: #3498db;
+        --text-color: #333;
+        --bg-color: #fff;
+        --border-color: #e0e0e0;
+        --hover-color: #f5f5f5;
+        --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      [data-theme="dark"] {
+        --primary-color: #2980b9;
+        --text-color: #f5f5f5;
+        --bg-color: #1a1a1a;
+        --border-color: #444;
+        --hover-color: #2a2a2a;
+        --shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-color);
+        background-color: var(--bg-color);
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.75rem 1.5rem;
+        background-color: var(--bg-color);
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow);
+        position: relative;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-weight: bold;
+        font-size: 1.25rem;
+        min-width: 0;
+        flex-shrink: 0;
+      }
+
+      .brand-logo {
+        height: 2rem;
+        width: auto;
+      }
+
+      .nav-container {
+        display: flex;
+        align-items: center;
+        flex-grow: 1;
+        justify-content: flex-end;
+        gap: 1rem;
+        min-width: 0;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+        gap: clamp(0.5rem, 2vw, 1.5rem);
+        margin: 0;
+        padding: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        flex-grow: 1;
+        max-width: 100%;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text-color);
+        padding: 0.5rem 0.75rem;
+        border-radius: 4px;
+        transition: background-color 0.2s;
+        white-space: nowrap;
+      }
+
+      .nav-links a:hover {
+        background-color: var(--hover-color);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        flex-shrink: 0;
+      }
+
+      .theme-toggle,
+      .language-selector,
+      .auth-button {
+        background: none;
+        border: 1px solid var(--border-color);
+        color: var(--text-color);
+        padding: 0.5rem 0.75rem;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        white-space: nowrap;
+      }
+
+      .theme-toggle:hover,
+      .language-selector:hover,
+      .auth-button:hover {
+        background-color: var(--hover-color);
+      }
+
+      .language-selector {
+        padding: 0.5rem 1.5rem 0.5rem 0.75rem;
+        appearance: none;
+        background-image: url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'><path fill='%23666' d='M2 0L0 2h4zm0 5L0 3h4z'/></svg>");
+        background-repeat: no-repeat;
+        background-position: right 0.5rem center;
+        background-size: 0.65rem;
+      }
+
+      .mobile-toggle {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: var(--text-color);
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .navbar {
+          padding: 0.75rem 1rem;
+        }
+
+        .nav-container {
+          flex-direction: column;
+          align-items: stretch;
+          width: 100%;
+          display: none;
+        }
+
+        .nav-links {
+          flex-direction: column;
+          gap: 0.5rem;
+          margin-bottom: 1rem;
+        }
+
+        .nav-links a {
+          padding: 0.75rem;
+          text-align: center;
+        }
+
+        .nav-actions {
+          flex-direction: column;
+          width: 100%;
+          gap: 0.5rem;
+        }
+
+        .theme-toggle,
+        .language-selector,
+        .auth-button {
+          width: 100%;
+          text-align: center;
+        }
+
+        .mobile-toggle {
+          display: block;
+        }
+
+        .nav-container.active {
+          display: flex;
+        }
+      }
+
+      /* Demo content */
+      .content {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+
+      .language-test {
+        margin-top: 2rem;
+        padding: 1rem;
+        background-color: var(--hover-color);
+        border-radius: 8px;
+      }
+
+      .language-buttons {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .language-test-button {
+        padding: 0.5rem 1rem;
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">
+        <img
+          src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0OThkYiI+PHBhdGggZD0iTTEyIDJMNCA3bDggNSA4LTUtOC01em0wIDE0TCA0IDExbDgtNSA4IDUtOCA1eiIvPjxwYXRoIGQ9Ik00IDdsOCA1IDgtNS04LTUtOHoiLz48L3N2Zz4="
+          alt="Logo"
+          class="brand-logo"
+        />
+        <span>BrandName</span>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle">☰</button>
+
+      <div class="nav-container" id="navContainer">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+          <select class="language-selector" id="languageSelector">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+          <button class="auth-button" id="authButton">Sign In</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="content">
+      <h1>Responsive Navbar Demo</h1>
+      <p>
+        This navbar fluidly adapts to different screen sizes without using hard
+        breakpoints. It uses flexbox, clamp(), and relative units to ensure it
+        works well on all devices.
+      </p>
+
+      <div class="language-test">
+        <h2>Test Language Changes</h2>
+        <p>
+          Click the buttons below to simulate how the navbar would look with
+          longer text in different languages:
+        </p>
+        <div class="language-buttons">
+          <button class="language-test-button" data-lang="en">English</button>
+          <button class="language-test-button" data-lang="es">
+            Spanish (Español)
+          </button>
+          <button class="language-test-button" data-lang="fr">
+            French (Français)
+          </button>
+          <button class="language-test-button" data-lang="de">
+            German (Deutsch)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Mobile toggle functionality
+      const mobileToggle = document.getElementById("mobileToggle");
+      const navContainer = document.getElementById("navContainer");
+
+      mobileToggle.addEventListener("click", () => {
+        navContainer.classList.toggle("active");
+      });
+
+      // Theme toggle functionality
+      const themeToggle = document.getElementById("themeToggle");
+      const prefersDarkScheme = window.matchMedia(
+        "(prefers-color-scheme: dark)"
+      );
+
+      // Check for saved theme preference or use OS preference
+      const currentTheme =
+        localStorage.getItem("theme") ||
+        (prefersDarkScheme.matches ? "dark" : "light");
+
+      if (currentTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        themeToggle.textContent = "☀️ Light Mode";
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme =
+          document.documentElement.getAttribute("data-theme");
+
+        if (currentTheme === "dark") {
+          document.documentElement.removeAttribute("data-theme");
+          themeToggle.textContent = "🌙 Dark Mode";
+          localStorage.setItem("theme", "light");
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          themeToggle.textContent = "☀️ Light Mode";
+          localStorage.setItem("theme", "dark");
+        }
+      });
+
+      // Language selector functionality
+      const languageSelector = document.getElementById("languageSelector");
+      const authButton = document.getElementById("authButton");
+
+      // Simulate language change
+      const languageButtons = document.querySelectorAll(
+        ".language-test-button"
+      );
+
+      languageButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const lang = button.getAttribute("data-lang");
+
+          // Update navbar text based on selected language
+          switch (lang) {
+            case "en":
+              document.querySelector(".brand span").textContent = "BrandName";
+              document.querySelectorAll(".nav-links a")[0].textContent = "Home";
+              document.querySelectorAll(".nav-links a")[1].textContent =
+                "About Us";
+              document.querySelectorAll(".nav-links a")[2].textContent =
+                "Services";
+              document.querySelectorAll(".nav-links a")[3].textContent =
+                "Contact";
+              authButton.textContent = "Sign In";
+              break;
+            case "es":
+              document.querySelector(".brand span").textContent = "NombreMarca";
+              document.querySelectorAll(".nav-links a")[0].textContent =
+                "Inicio";
+              document.querySelectorAll(".nav-links a")[1].textContent =
+                "Acerca de Nosotros";
+              document.querySelectorAll(".nav-links a")[2].textContent =
+                "Servicios";
+              document.querySelectorAll(".nav-links a")[3].textContent =
+                "Contacto";
+              authButton.textContent = "Iniciar Sesión";
+              break;
+            case "fr":
+              document.querySelector(".brand span").textContent = "NomMarque";
+              document.querySelectorAll(".nav-links a")[0].textContent =
+                "Accueil";
+              document.querySelectorAll(".nav-links a")[1].textContent =
+                "À Propos";
+              document.querySelectorAll(".nav-links a")[2].textContent =
+                "Services";
+              document.querySelectorAll(".nav-links a")[3].textContent =
+                "Contact";
+              authButton.textContent = "Se Connecter";
+              break;
+            case "de":
+              document.querySelector(".brand span").textContent = "Markenname";
+              document.querySelectorAll(".nav-links a")[0].textContent =
+                "Startseite";
+              document.querySelectorAll(".nav-links a")[1].textContent =
+                "Über Uns";
+              document.querySelectorAll(".nav-links a")[2].textContent =
+                "Dienstleistungen";
+              document.querySelectorAll(".nav-links a")[3].textContent =
+                "Kontakt";
+              authButton.textContent = "Anmelden";
+              break;
+          }
+
+          // Also update the language selector
+          languageSelector.value = lang;
+        });
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener("click", (event) => {
+        if (
+          !event.target.closest(".navbar") &&
+          navContainer.classList.contains("active")
+        ) {
+          navContainer.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>

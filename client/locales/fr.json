@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Accueil",
+    "auctions": "Gavel Gallery | Enchères",
+    "auction": "Gavel Gallery | Enchère",
+    "edit": "Gavel Gallery | Modifier l’enchère",
+    "sell": "Gavel Gallery | Vendre",
+    "about": "Gavel Gallery | À propos",
+    "how": "Gavel Gallery | Fonctionnement",
+    "profile": "Gavel Gallery | Profil",
+    "register": "Gavel Gallery | Inscription",
+    "login": "Gavel Gallery | Connexion"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "Créez votre compte !",
+      "subheading": "Créez votre compte Gavel Gallery et commencez à acheter et vendre facilement.</br>Rejoignez une communauté en pleine croissance où vous pouvez publier des objets, enchérir et suivre votre activité en un seul endroit sécurisé.</br>L’inscription est rapide et simple, avec un accès immédiat à toutes les fonctionnalités et une expérience personnalisée.",
+      "heading-mobile": "Inscrivez-vous !",
+      "subheading-mobile": "Commencez dès maintenant !",
+
+      "login": "Déjà un compte ? <a class='link' href='login.html'>Connexion</a>"
+    },
+    "login": {
+      "heading": "Connectez-vous maintenant !",
+      "subheading": "Bienvenue de retour sur Gavel Gallery.</br>Connectez-vous pour accéder à votre compte, gérer vos annonces, suivre les enchères et placer des offres en temps réel.</br>Notre système sécurisé protège vos données tout en offrant une expérience fluide et fiable.",
+      "heading-mobile": "Connexion rapide !",
+      "subheading-mobile": "Continuez votre parcours !",
+
+      "register": "Pas encore de compte ? <a class='link' href='register.html'>Inscription</a>"
+    },
+    "form": {
+      "firstname": "Prénom",
+      "firstname_placeholder": "Jean",
+      "lastname": "Nom",
+      "lastname_placeholder": "Dupont",
+      "email": "Email",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Mot de passe",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Robustesse du mot de passe : ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Faible",
+      "password_strength_fair": "Moyenne",
+      "password_strength_good": "Bonne",
+      "password_strength_strong": "Forte",
+      "confirm_password": "Confirmer le mot de passe",
+      "accept-terms": "J’accepte les <a class='link' href='#'>Conditions générales</a> et la <a class='link' href='#'>Politique de confidentialité</a>",
+      "register": "S’inscrire",
+      "login": "Se connecter"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Enchères",
+    "sell": "Vendre",
+    "about": "À propos",
+    "how": "Fonctionnement",
+    "register": "Inscription",
+    "login": "Connexion"
+  },
+
+  "hero": {
+    "heading": "Une expérience d’enchères de confiance",
+    "subheading": "L’équipe experte de Gavel Gallery garantit que vos biens sont entre de bonnes mains.<br>Enchérissez ou vendez en toute tranquillité.",
+    "cta": "Enchérir",
+    "column": {
+      "front": "Sculptures",
+      "top": "Montres",
+      "back": "Antiquités",
+      "bottom": "et plus"
+    }
+  },
+
+  "index": {
+    "trendy": "Enchères tendances",
+    "featured": "Enchères en vedette"
+  },
+
+  "notification": {
+    "newAuction": "Nouvelle enchère :",
+    "bidSuccess": "Offre placée !",
+    "intError": "L’offre doit être un nombre entier !"
+  },
+
+  "auctions": {
+    "title": "Explorez les <i>enchères</i>",
+    "filter": "Filtrer par :",
+    "category": "Catégorie",
+    "subcategory": "Sous-catégorie",
+    "price": "Prix",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Réinitialiser",
+    "active": "Actives uniquement",
+
+    "amount": "Affichage : ",
+    "sort": "Trier par :",
+    "endingsoon": "Se termine bientôt",
+    "asc": "Prix : bas → haut",
+    "desc": "Prix : haut → bas",
+    "pagination": "Enchères / Page :"
+  },
+
+  "auction-card": {
+    "currentbid": "Offre actuelle",
+    "timeRemaining": "Se termine dans :"
+  },
+
+  "category": {
+    "All": "Toutes",
+    "Art": "Art",
+    "Electronics": "Électronique",
+    "Fashion": "Mode",
+    "Other": "Autres"
+  },
+
+  "subcategory": {
+    "All": "Toutes",
+    "Other": "Autres",
+
+    "Paintings": "Peintures",
+    "Sculptures": "Sculptures",
+    "Prints": "Photographie",
+
+    "Mobile Phones": "Téléphones",
+    "PCs": "Ordinateurs",
+    "Cameras": "Appareils photo",
+
+    "Jewellery": "Bijoux",
+    "Watches": "Montres",
+    "Clothings": "Vêtements",
+
+    "Furnitures": "Meubles",
+    "Collectibles": "Objets de collection",
+    "Antiques": "Antiquités"
+  },
+
+  "timer": {
+    "days": "jours",
+    "hours": "heures",
+    "min": "min",
+    "sec": "sec"
+  },
+
+  "auction": {
+    "pending": "En attente",
+    "active": "Active",
+    "ended": "Terminée",
+    "view-all-images": "Voir tout",
+    "description": "Description",
+    "seller": "(Vendeur)",
+    "currentbid": "Offre actuelle :",
+    "placebidlabel": "Placez votre offre",
+    "placebid": "Enchérir",
+    "starttime": "Début :",
+    "endtime": "Fin :",
+    "created": "Création :",
+    "biddinghistory": "Historique des offres",
+    "bids": "offres",
+    "nobids": "Aucune offre pour le moment !",
+    "time": {
+      "ended": "Terminée",
+      "days": "jours",
+      "hours": "h",
+      "minutes": "minutes",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Modifiez votre <i>enchère</i>",
+    "title_label": "Titre",
+    "description_label": "Description",
+    "category_label": "Catégorie",
+    "subcategory_label": "Sous-catégorie",
+    "starting_bid_label": "Offre de départ",
+    "start_time_label": "Heure de début",
+    "end_time_label": "Heure de fin",
+    "images_label": "Images",
+    "images_hint": "Jusqu’à 10 images. La première sera principale.",
+    "save_button": "Enregistrer",
+    "delete_button": "Supprimer l’enchère"
+  },
+
+  "sell": {
+    "pageTitle": "Créer une <i>enchère</i>",
+    "title": "Titre <span class='required'>*</span>",
+    "titlePlaceholder": "Titre de votre enchère",
+    "description": "Description",
+    "descriptionPlaceholder": "Décrivez votre enchère",
+    "startingBid": "Offre de départ <span class='required'>*</span>",
+    "category": "Catégorie <span class='required'>*</span>",
+    "subcategory": "Sous-catégorie <span class='required'>*</span>",
+    "startTime": "Heure de début <span class='required'>*</span>",
+    "endTime": "Heure de fin <span class='required'>*</span>",
+    "uploadPrompt": "Glissez vos images ou cliquez pour parcourir",
+    "uploadLimit": "Jusqu’à 10 images (JPG, PNG, GIF, WEBP, max 10MB)",
+    "submit": "Publier l’enchère",
+    "loading": "Chargement...",
+
+    "errEndBeforeStart": "La fin doit être après le début !",
+    "errNoImg": "Ajoutez au moins une image !",
+    "errOversizeImg": "Une ou plusieurs images dépassent 10 MB !",
+    "errMaxImg": "Maximum 10 images autorisées !"
+  },
+
+  "about": {
+    "title": "Un héritage <i>réinventé</i><br/>pour les collectionneurs modernes",
+    "sub": "Gavel Gallery relie vendeurs et acheteurs via une plateforme simple et transparente. Notre objectif est de rendre les enchères accessibles à tous, des objets rares aux biens du quotidien.",
+    "team": {
+      "title": "Notre équipe",
+      "sub": "CRÉATEURS DE L’EXTRAORDINAIRE",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Dirige le design et crée des interfaces intuitives.",
+      "member2title": "Backend",
+      "member2desc": "Développe des systèmes sécurisés et évolutifs.",
+      "member3title": "Données & documentation",
+      "member3desc": "Gère les données et rédige la documentation."
+    },
+    "values": {
+      "title": "Le standard Gavel Gallery",
+      "sub": "EXCELLENCE ABSOLUE",
+      "value1title": "Sagesse ancienne",
+      "value1desc": "Une expertise intemporelle pour chaque enchère.",
+      "value2title": "Clarté moderne",
+      "value2desc": "Une plateforme claire et intuitive.",
+      "value3title": "Discrétion totale",
+      "value3desc": "Sécurité et confidentialité garanties."
+    },
+
+    "cta": {
+      "title": "Enchérissez facilement.",
+      "sub": "Rejoignez une communauté internationale.",
+      "auctions": "Explorer les enchères",
+      "register": "Devenir membre"
+    }
+  },
+
+  "how": {
+    "title": "Comment l’enchère <i>fonctionne</i></br>en étapes simples",
+    "sub": "Un processus clair du début à la fin. Notre plateforme rend l’achat et la vente simples et sécurisés.",
+    "process": {
+      "title1": "Pour acheteurs",
+      "sub1": "Explorer et enchérir",
+      "title2": "Pour vendeurs",
+      "sub2": "Présenter et vendre",
+      "buyer": {
+        "t1": "Inscription / Connexion",
+        "d1": "Inscription gratuite pour enchérir.",
+        "b1": "vérification sécurisée",
+        "t2": "Recherche précise",
+        "d2": "Parcourez et filtrez les catégories.",
+        "b2": "catégories",
+        "b3": "sous-catégorie",
+        "b4": "tri & filtre",
+        "t3": "Placez une offre",
+        "d3": "Consultez prix et temps.",
+        "t4": "Gagnez",
+        "d4": "La meilleure offre gagne."
+      },
+      "seller": {
+        "t1": "Inscription / Connexion",
+        "d1": "Inscription gratuite pour vendre.",
+        "t2": "Publier un objet",
+        "d2": "Ajoutez détails et images.",
+        "b1": "prix de départ",
+        "b2": "catégorie · sous-catégorie",
+        "b3": "durée",
+        "t3": "Gérer",
+        "d3": "Suivez l’activité en temps réel.",
+        "t4": "Clôture",
+        "d4": "La meilleure offre gagne."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Questions fréquentes",
+      "q1": "Puis-je modifier mon enchère ?",
+      "a1": "Oui, modifications mineures possibles.",
+      "q2": "Quelles catégories existent ?",
+      "a2": "Plus de 15 sous-catégories.",
+      "q3": "Où voir mes gains ?",
+      "a3": "Profil → “Gagnées”.",
+      "q4": "Que se passe-t-il à la fin ?",
+      "a4": "La meilleure offre gagne.",
+      "q5": "Y a-t-il des filtres ?",
+      "a5": "Oui, prix et catégories.",
+      "q6": "Deux comptes nécessaires ?",
+      "a6": "Non, un seul suffit."
+    }
+  },
+
+  "profile": {
+    "welcome": "Bienvenue,",
+    "email": "Email :",
+    "memberSince": "Membre depuis :",
+    "auctionsListed": "Enchères créées :",
+    "bidsPlaced": "Offres placées :",
+    "myAuctions": "Mes enchères",
+    "myWonAuctions": "Enchères gagnées",
+    "logout": "Déconnexion"
+  },
+
+  "footer": {
+    "site-map__title": "Plan du site",
+    "rights": "© Gavel Gallery 2026. Tous droits réservés.",
+    "terms": "Conditions générales",
+    "priv": "Confidentialité"
+  }
+}

@@ -1,0 +1,121 @@
+.auction-card {
+  display: flex;
+  gap: 2.5rem;
+
+  cursor: pointer;
+  text-decoration: none;
+
+  & .auction-card__image-wrapper {
+    position: relative;
+
+    block-size: 100%;
+    aspect-ratio: 1.5 / 1;
+    filter: var(--drop-shadow-2);
+
+    overflow: hidden;
+
+    transition: aspect-ratio var(--transition);
+
+    & .auction-card__image {
+      position: absolute;
+      inset: 0;
+
+      background-color: var(--clr-accent-dark);
+      background-image: url(../assets/uploads/imgplaceholder.png);
+      background-size: cover;
+      background-position: center;
+      clip-path: polygon(2.5rem 0, 100% 0, 100% 100%, 0 100%, 0 2rem);
+
+      transition: transform var(--transition);
+    }
+  }
+
+  & .auction-card__description {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-block-size: 12rem;
+
+    & .auction-card__title {
+      margin-block: 0.25rem 2rem;
+      max-block-size: 5rem;
+      overflow: auto;
+      overflow-wrap: anywhere;
+
+      scrollbar-color: var(--clr-accent-dark) transparent;
+      scrollbar-width: thin;
+
+      font-family: "Playfair", serif;
+      font-weight: 700;
+      font-size: 1.75rem;
+      color: var(--clr-accent-dark);
+    }
+
+    & .auction-card__category,
+    & .auction-card__bid-label,
+    & .auction-card__end-label {
+      font-size: 1rem;
+      color: var(--clr-brand);
+      white-space: nowrap;
+      line-height: 1rem;
+    }
+
+    & .auction-card__info {
+      margin-block-start: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    & .auction-card__bid-amount {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: var(--clr-accent-light);
+      white-space: nowrap;
+      max-inline-size: 15rem;
+      overflow: auto;
+
+      scrollbar-color: var(--clr-accent-light) transparent;
+      scrollbar-width: thin;
+
+      & .odometer {
+        display: inline-flex;
+        overflow: hidden;
+        height: 1em;
+        font-variant-numeric: tabular-nums;
+
+        & .digit {
+          width: 0.65em;
+          overflow: hidden;
+
+          & span {
+            display: block;
+            will-change: transform;
+            transform: translateZ(0);
+            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+            & div {
+              height: 1em;
+              line-height: 1em;
+            }
+          }
+        }
+      }
+    }
+
+    & .auction-card__end-label {
+      margin-block-start: 1rem;
+    }
+  }
+
+  &:hover,
+  &:focus-within {
+    /* outline: none; */
+
+    & .auction-card__image-wrapper {
+      aspect-ratio: 1.6 / 1;
+    }
+  }
+}

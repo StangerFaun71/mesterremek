@@ -1,0 +1,7 @@
+sculpture
+watch
+vase
+handbag
+rare coin
+
+(dall-e)

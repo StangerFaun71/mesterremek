@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js Hover Object</title>
+  </head>
+  <body>
+    <!-- The responsive section -->
+    <section class="three-container" id="three-section"></section>
+
+    <!-- Three.js and GLTFLoader -->
+    <script src="https://unpkg.com/three@0.159.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.159.0/examples/js/loaders/GLTFLoader.js"></script>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    background: #111;
+    overflow-x: hidden;
+    font-family: sans-serif;
+  }
+
+  /* Responsive section */
+  .three-container {
+    width: 100%;
+    height: 100vh; /* full screen section */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js"
+    }
+  }
+</script>
+<script>
+  // THREE.JS SETUP ----------------------------------------------
+
+  // Get the section element
+  const container = document.getElementById("three-section");
+
+  // Create scene, camera, and renderer
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x111111);
+
+  const camera = new THREE.PerspectiveCamera(
+    45,
+    container.clientWidth / container.clientHeight,
+    0.1,
+    100
+  );
+  camera.position.set(0, 1, 3);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setPixelRatio(window.devicePixelRatio);
+  container.appendChild(renderer.domElement);
+
+  // LIGHTING -----------------------------------------------------
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+  scene.add(ambientLight);
+
+  const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
+  directionalLight.position.set(3, 3, 5);
+  scene.add(directionalLight);
+
+  // LOAD GLTF MODEL ---------------------------------------------
+  const loader = new THREE.GLTFLoader();
+  let model; // reference to the loaded model
+
+  loader.load(
+    "../../assets/3d/sculpture_bust_of_roza_loewenfeld.glb",
+    (gltf) => {
+      model = gltf.scene;
+      model.scale.set(1, 1, 1);
+      scene.add(model);
+    },
+    (xhr) => console.log((xhr.loaded / xhr.total) * 100 + "% loaded"),
+    (error) => console.error("Error loading model:", error)
+  );
+
+  // INTERACTION LOGIC -------------------------------------------
+
+  // Variables controlling spin and hover behavior
+  let targetRotationY = 0;
+  let targetRotationX = 0;
+  let spinSpeed = 0.005; // base slow rotation speed
+  let isHovering = false;
+
+  // Track cursor position normalized to [-1, 1]
+  let mouseX = 0;
+  let mouseY = 0;
+
+  container.addEventListener("mouseenter", () => {
+    isHovering = true;
+  });
+
+  container.addEventListener("mouseleave", () => {
+    isHovering = false;
+    // When leaving, reset the target rotation
+    targetRotationX = 0;
+    targetRotationY = 0;
+  });
+
+  container.addEventListener("mousemove", (event) => {
+    // Normalize mouse position to [-1, 1]
+    const rect = container.getBoundingClientRect();
+    mouseX = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+    mouseY = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+
+    // Only update if hovering
+    if (isHovering) {
+      // Scale effect to smaller rotation angles
+      targetRotationY = mouseX * 0.5;
+      targetRotationX = mouseY * 0.3;
+    }
+  });
+
+  // ANIMATION LOOP ----------------------------------------------
+  function animate() {
+    requestAnimationFrame(animate);
+
+    if (model) {
+      if (!isHovering) {
+        // Slowly spin when not hovered
+        model.rotation.y += spinSpeed;
+      } else {
+        // Smoothly transition to follow the cursor
+        model.rotation.y += (targetRotationY - model.rotation.y) * 0.05;
+        model.rotation.x += (targetRotationX - model.rotation.x) * 0.05;
+      }
+
+      // When leaving hover, smoothly return to front before resuming spin
+      if (!isHovering && Math.abs(model.rotation.x) > 0.001) {
+        model.rotation.x += (0 - model.rotation.x) * 0.05;
+      }
+    }
+
+    renderer.render(scene, camera);
+  }
+
+  animate();
+
+  // HANDLE RESIZE -----------------------------------------------
+  window.addEventListener("resize", () => {
+    camera.aspect = container.clientWidth / container.clientHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(container.clientWidth, container.clientHeight);
+  });
+</script>

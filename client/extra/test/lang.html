@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="lang-selector">
+      <label class="lang-option">
+        <span class="lang-flag"><img src="flag-uk.png" alt="" /></span>
+        <span class="lang-name">English</span>
+        <input type="radio" name="lang" checked />
+        <span class="radio-indicator"></span>
+      </label>
+
+      <label class="lang-option">
+        <span class="lang-flag"><img src="flag-hu.png" alt="" /></span>
+        <span class="lang-name">Magyar</span>
+        <input type="radio" name="lang" />
+        <span class="radio-indicator"></span>
+      </label>
+
+      <label class="lang-option">
+        <span class="lang-flag"><img src="flag-de.png" alt="" /></span>
+        <span class="lang-name">Deutsch</span>
+        <input type="radio" name="lang" />
+        <span class="radio-indicator"></span>
+      </label>
+
+      <label class="lang-option">
+        <span class="lang-flag placeholder"></span>
+        <span class="lang-name">Lorem</span>
+        <input type="radio" name="lang" />
+        <span class="radio-indicator"></span>
+      </label>
+
+      <label class="lang-option">
+        <span class="lang-flag placeholder"></span>
+        <span class="lang-name">Lorem</span>
+        <input type="radio" name="lang" />
+        <span class="radio-indicator"></span>
+      </label>
+
+      <label class="lang-option">
+        <span class="lang-flag placeholder"></span>
+        <span class="lang-name">Lorem</span>
+        <input type="radio" name="lang" />
+        <span class="radio-indicator"></span>
+      </label>
+    </div>
+  </body>
+</html>
+
+<style>
+  .lang-selector {
+    width: 260px;
+    background: #4a2768; /* deep purple background */
+    padding: 10px 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .lang-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 2px solid #a68d66; /* golden brown border */
+    margin: 6px 12px;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .lang-flag {
+    width: 26px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .lang-flag img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .lang-flag.placeholder {
+    background: white;
+    border: 1px solid #ddd;
+  }
+
+  .lang-name {
+    flex: 1;
+    font-size: 15px;
+  }
+
+  /* hide default radio */
+  .lang-option input[type="radio"] {
+    display: none;
+  }
+
+  /* custom radio circle */
+  .radio-indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #a68d66;
+    border-radius: 50%;
+    box-sizing: border-box;
+    position: relative;
+  }
+
+  /* filled dot when checked */
+  .lang-option input[type="radio"]:checked + .radio-indicator::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #a68d66;
+  }
+
+  .lang-option:has(input[type="radio"]:checked) {
+    background: #6b5333; /* highlighted top row */
+  }
+</style>

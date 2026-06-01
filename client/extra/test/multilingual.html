@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gavel Gallery</title>
+  </head>
+
+  <body>
+    <nav class="nav">
+      <a href="multilingual.html" class="nav__link" data-i18n="navbar.home"></a>
+      <a
+        href="multilingual2.html"
+        class="nav__link"
+        data-i18n="navbar.auctions"
+      ></a>
+
+      <div class="nav__language">
+        <label for="languageSelect" data-i18n="navbar.language"></label>
+        <select id="languageSelect">
+          <option value="en">English</option>
+          <option value="hu">Magyar</option>
+        </select>
+      </div>
+    </nav>
+
+    <main>
+      <h1 data-i18n="index.heading"></h1>
+      <p data-i18n="index.description"></p>
+      <a href="auctions.html" data-i18n="index.cta"></a>
+    </main>
+    <script type="module" src="./scripts/app.js" defer></script>
+  </body>
+</html>

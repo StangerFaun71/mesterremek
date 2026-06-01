@@ -1,0 +1,311 @@
+{
+  "tab-title": {
+    "index": "Gavel Gallery | Inicio",
+    "auctions": "Gavel Gallery | Subastas",
+    "auction": "Gavel Gallery | Subasta",
+    "edit": "Gavel Gallery | Editar subasta",
+    "sell": "Gavel Gallery | Vender",
+    "about": "Gavel Gallery | Sobre nosotros",
+    "how": "Gavel Gallery | Cómo funciona",
+    "profile": "Gavel Gallery | Perfil",
+    "register": "Gavel Gallery | Registro",
+    "login": "Gavel Gallery | Iniciar sesión"
+  },
+
+  "auth": {
+    "register": {
+      "heading": "¡Crea tu cuenta!",
+      "subheading": "Crea tu cuenta en Gavel Gallery y comienza a comprar y vender fácilmente.</br>Únete a una comunidad en crecimiento donde puedes publicar artículos, hacer ofertas y seguir tu actividad en un solo lugar seguro.</br>El registro es rápido y sencillo, con acceso inmediato a todas las funciones y una experiencia de subastas personalizada.",
+      "heading-mobile": "¡Regístrate ahora!",
+      "subheading-mobile": "¡Empieza tu camino ahora!",
+
+      "login": "¿Ya tienes cuenta? <a class='link' href='login.html'>Inicia sesión</a>"
+    },
+    "login": {
+      "heading": "¡Inicia sesión ahora!",
+      "subheading": "Bienvenido de nuevo a Gavel Gallery.</br>Inicia sesión para acceder a tu cuenta, gestionar tus publicaciones, seguir subastas y hacer ofertas en tiempo real.</br>Nuestro sistema seguro protege tus datos mientras disfrutas de una experiencia fluida.",
+      "heading-mobile": "¡Inicia sesión!",
+      "subheading-mobile": "¡Continúa tu camino!",
+
+      "register": "¿No tienes cuenta? <a class='link' href='register.html'>Regístrate</a>"
+    },
+    "form": {
+      "firstname": "Nombre",
+      "firstname_placeholder": "Juan",
+      "lastname": "Apellido",
+      "lastname_placeholder": "Pérez",
+      "email": "Correo",
+      "email_placeholder": "johndoe@gmail.com",
+      "password": "Contraseña",
+      "password_placeholder": "●●●●●●●●",
+      "password_strength": "Fortaleza de la contraseña: ",
+      "password_strength_-": "-",
+      "password_strength_weak": "Débil",
+      "password_strength_fair": "Aceptable",
+      "password_strength_good": "Buena",
+      "password_strength_strong": "Fuerte",
+      "confirm_password": "Confirmar contraseña",
+      "accept-terms": "Acepto los <a class='link' href='#'>Términos y condiciones</a> y la <a class='link' href='#'>Política de privacidad</a>",
+      "register": "Registrarse",
+      "login": "Iniciar sesión"
+    }
+  },
+
+  "navbar": {
+    "auctions": "Subastas",
+    "sell": "Vender",
+    "about": "Sobre nosotros",
+    "how": "Cómo funciona",
+    "register": "Registro",
+    "login": "Iniciar sesión"
+  },
+
+  "hero": {
+    "heading": "Una experiencia de subastas en la que puedes confiar",
+    "subheading": "El equipo experto de Gavel Gallery asegura que tus objetos estén en buenas manos.<br>Ofrece o vende tus artículos con total tranquilidad.",
+    "cta": "Ofertar ahora",
+    "column": {
+      "front": "Esculturas",
+      "top": "Relojes",
+      "back": "Antigüedades",
+      "bottom": "y más"
+    }
+  },
+
+  "index": {
+    "trendy": "Subastas de tendencia",
+    "featured": "Subastas destacadas"
+  },
+
+  "notification": {
+    "newAuction": "Nueva subasta:",
+    "bidSuccess": "¡Oferta realizada!",
+    "intError": "¡La oferta debe ser un número entero!"
+  },
+
+  "auctions": {
+    "title": "Explora <i>subastas</i>",
+    "filter": "Filtrar por:",
+    "category": "Categoría",
+    "subcategory": "Subcategoría",
+    "price": "Precio",
+    "min": "Min",
+    "max": "Max",
+    "clear": "Limpiar",
+    "active": "Solo activas",
+
+    "amount": "Mostrando: ",
+    "sort": "Ordenar por:",
+    "endingsoon": "Finaliza pronto",
+    "asc": "Precio: bajo → alto",
+    "desc": "Precio: alto → bajo",
+    "pagination": "Subastas / Página:"
+  },
+
+  "auction-card": {
+    "currentbid": "Oferta actual",
+    "timeRemaining": "Termina en:"
+  },
+
+  "category": {
+    "All": "Todas",
+    "Art": "Arte",
+    "Electronics": "Electrónica",
+    "Fashion": "Moda",
+    "Other": "Otros"
+  },
+
+  "subcategory": {
+    "All": "Todas",
+    "Other": "Otros",
+
+    "Paintings": "Pinturas",
+    "Sculptures": "Esculturas",
+    "Prints": "Fotografía",
+
+    "Mobile Phones": "Teléfonos móviles",
+    "PCs": "Ordenadores",
+    "Cameras": "Cámaras",
+
+    "Jewellery": "Joyería",
+    "Watches": "Relojes",
+    "Clothings": "Ropa",
+
+    "Furnitures": "Muebles",
+    "Collectibles": "Coleccionables",
+    "Antiques": "Antigüedades"
+  },
+
+  "timer": {
+    "days": "días",
+    "hours": "horas",
+    "min": "min",
+    "sec": "seg"
+  },
+
+  "auction": {
+    "pending": "Pendiente",
+    "active": "Activa",
+    "ended": "Finalizada",
+    "view-all-images": "Ver todo",
+    "description": "Descripción",
+    "seller": "(Vendedor)",
+    "currentbid": "Oferta actual:",
+    "placebidlabel": "Haz tu oferta",
+    "placebid": "Ofertar",
+    "starttime": "Inicio:",
+    "endtime": "Fin:",
+    "created": "Creación:",
+    "biddinghistory": "Historial de ofertas",
+    "bids": "ofertas",
+    "nobids": "¡Aún no hay ofertas!",
+    "time": {
+      "ended": "Finalizada",
+      "days": "días",
+      "hours": "h",
+      "minutes": "minutos",
+      "minutes_short": "m"
+    }
+  },
+
+  "edit": {
+    "title": "Edita tu <i>subasta</i>",
+    "title_label": "Título",
+    "description_label": "Descripción",
+    "category_label": "Categoría",
+    "subcategory_label": "Subcategoría",
+    "starting_bid_label": "Oferta inicial",
+    "start_time_label": "Hora de inicio",
+    "end_time_label": "Hora de fin",
+    "images_label": "Imágenes",
+    "images_hint": "Puedes subir hasta 10 imágenes. La primera será la principal.",
+    "save_button": "Guardar cambios",
+    "delete_button": "Eliminar subasta"
+  },
+
+  "sell": {
+    "pageTitle": "Crea una <i>subasta</i>",
+    "title": "Título <span class='required'>*</span>",
+    "titlePlaceholder": "Título de tu subasta",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Describe tu subasta",
+    "startingBid": "Oferta inicial <span class='required'>*</span>",
+    "category": "Categoría <span class='required'>*</span>",
+    "subcategory": "Subcategoría <span class='required'>*</span>",
+    "startTime": "Hora de inicio <span class='required'>*</span>",
+    "endTime": "Hora de fin <span class='required'>*</span>",
+    "uploadPrompt": "Arrastra imágenes aquí o haz clic para subir",
+    "uploadLimit": "Hasta 10 imágenes (JPG, PNG, GIF, WEBP, máx. 10MB cada una)",
+    "submit": "Publicar subasta",
+    "loading": "Cargando...",
+
+    "errEndBeforeStart": "¡La hora de fin debe ser posterior al inicio!",
+    "errNoImg": "¡Sube al menos una imagen!",
+    "errOversizeImg": "¡Una o más imágenes superan los 10 MB!",
+    "errMaxImg": "¡Máximo 10 imágenes!"
+  },
+
+  "about": {
+    "title": "Un legado <i>reimaginado</i><br/>para el coleccionista moderno",
+    "sub": "Como plataforma moderna, Gavel Gallery conecta vendedores y compradores mediante una interfaz clara y fácil de usar. Nuestro objetivo es hacer las subastas accesibles para todos, desde piezas raras hasta objetos cotidianos.",
+    "team": {
+      "title": "Conoce al equipo",
+      "sub": "CREADORES DE LO EXTRAORDINARIO",
+      "member1title": "Lead & Frontend",
+      "member1desc": "Lidera el diseño y crea interfaces intuitivas.",
+      "member2title": "Backend",
+      "member2desc": "Desarrolla sistemas seguros y escalables.",
+      "member3title": "Datos y documentación",
+      "member3desc": "Gestiona datos y crea documentación clara."
+    },
+    "values": {
+      "title": "El estándar de Gavel Gallery",
+      "sub": "EXCELENCIA SIN COMPROMISOS",
+      "value1title": "Sabiduría antigua",
+      "value1desc": "Experiencia atemporal en cada subasta.",
+      "value2title": "Claridad moderna",
+      "value2desc": "Plataforma clara y fácil de usar.",
+      "value3title": "Discreción total",
+      "value3desc": "Privacidad y seguridad garantizadas."
+    },
+
+    "cta": {
+      "title": "Ofertar con facilidad.",
+      "sub": "Únete a una comunidad internacional.",
+      "auctions": "Explorar subastas",
+      "register": "Hazte miembro"
+    }
+  },
+
+  "how": {
+    "title": "Cómo <i>funciona</i> la subasta</br>en pasos simples",
+    "sub": "Un proceso claro de inicio a fin. Nuestra plataforma hace comprar y vender fácil y seguro.",
+    "process": {
+      "title1": "Para compradores",
+      "sub1": "Explorar y ofertar",
+      "title2": "Para vendedores",
+      "sub2": "Mostrar y vender",
+      "buyer": {
+        "t1": "Registrarse / Iniciar sesión",
+        "d1": "Regístrate gratis para ofertar.",
+        "b1": "verificación segura",
+        "t2": "Buscar con precisión",
+        "d2": "Explora y filtra categorías.",
+        "b2": "categorías",
+        "b3": "subcategoría",
+        "b4": "ordenar y filtrar",
+        "t3": "Haz tu oferta",
+        "d3": "Consulta precios y tiempo.",
+        "t4": "Gana",
+        "d4": "La oferta más alta gana."
+      },
+      "seller": {
+        "t1": "Registrarse / Iniciar sesión",
+        "d1": "Regístrate gratis para vender.",
+        "t2": "Publicar artículo",
+        "d2": "Añade detalles e imágenes.",
+        "b1": "precio inicial",
+        "b2": "categoría · subcategoría",
+        "b3": "duración",
+        "t3": "Gestionar",
+        "d3": "Sigue la actividad en tiempo real.",
+        "t4": "Cierre",
+        "d4": "La oferta más alta gana."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "sub": "Preguntas frecuentes",
+      "q1": "¿Puedo editar mi subasta?",
+      "a1": "Sí, pequeños cambios son posibles.",
+      "q2": "¿Qué categorías hay?",
+      "a2": "Más de 15 subcategorías.",
+      "q3": "¿Dónde veo las ganadas?",
+      "a3": "En perfil → “Ganadas”.",
+      "q4": "¿Qué pasa al final?",
+      "a4": "Gana la oferta más alta.",
+      "q5": "¿Hay filtros?",
+      "a5": "Sí, por precio y categoría.",
+      "q6": "¿Necesito dos cuentas?",
+      "a6": "No, una sola es suficiente."
+    }
+  },
+
+  "profile": {
+    "welcome": "Bienvenido,",
+    "email": "Correo:",
+    "memberSince": "Miembro desde:",
+    "auctionsListed": "Subastas publicadas:",
+    "bidsPlaced": "Ofertas realizadas:",
+    "myAuctions": "Mis subastas",
+    "myWonAuctions": "Subastas ganadas",
+    "logout": "Cerrar sesión"
+  },
+
+  "footer": {
+    "site-map__title": "Mapa del sitio",
+    "rights": "© Gavel Gallery 2026. Todos los derechos reservados.",
+    "terms": "Términos y condiciones",
+    "priv": "Política de privacidad"
+  }
+}

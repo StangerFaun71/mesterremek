@@ -1,0 +1,79 @@
+First Name: Liam
+Last Name: Novak
+Email: liam.novak.dev@gmail.com
+Password: L!amN0vak#21
+
+First Name: Sofia
+Last Name: Alvarez
+Email: sofia.alvarez.mail@outlook.com
+Password: Sof!aA#982
+
+First Name: Bence
+Last Name: Tóth
+Email: bence.toth.hu@gmail.com
+Password: B3nceT0th!26
+
+First Name: Kenji
+Last Name: Tanaka
+Email: kenji.tanaka.jp@yahoo.com
+Password: K3njiT@2024
+
+First Name: Amara
+Last Name: Okafor
+Email: amara.okafor.ng@gmail.com
+Password: Am@ra#7781
+
+First Name: Lucas
+Last Name: Müller
+Email: lucas.mueller.de@proton.me
+Password: LMu3ller!55
+
+First Name: Emma
+Last Name: Dubois
+Email: emma.dubois.fr@gmail.com
+Password: Emm@D#443
+
+First Name: Arjun
+Last Name: Patel
+Email: arjun.patel.in@outlook.com
+Password: ArjUn#2025
+
+First Name: Matej
+Last Name: Kovac
+Email: matej.kovac.sk@gmail.com
+Password: M@tejK88!
+
+First Name: Isabella
+Last Name: Rossi
+Email: isabella.rossi.it@yahoo.com
+Password: Isab3lla#77
+
+First Name: Noah
+Last Name: Jensen
+Email: noah.jensen.dk@proton.me
+Password: N0ahJ!234
+
+First Name: Yara
+Last Name: Haddad
+Email: yara.haddad.lb@gmail.com
+Password: Y@raH#990
+
+First Name: Daniel
+Last Name: Silva
+Email: daniel.silva.br@outlook.com
+Password: DSilv@445
+
+First Name: Chen
+Last Name: Wei
+Email: chen.wei.cn@yahoo.com
+Password: Ch3nW!ei88
+
+First Name: Oliver
+Last Name: Smith
+Email: oliver.smith.uk@gmail.com
+Password: Oliv3r#111
+
+First Name: Zoltán
+Last Name: Farkas
+Email: zoltan.farkas.hu@proton.me
+Password: ZFark@s2024

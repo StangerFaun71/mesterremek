@@ -1,0 +1,17 @@
+// middleware/auth.js
+const jwt = require("jsonwebtoken");
+const { JWT_SECRET } = require("../config/constants");
+
+const auth = (req, res, next) => {
+  const token = req.headers.authorization?.replace("Bearer ", "");
+  if (!token) return res.status(401).json({ error: "Missing Authorization" });
+
+  try {
+    req.user = jwt.verify(token, JWT_SECRET);
+    next();
+  } catch (err) {
+    res.status(401).json({ error: "Invalid token" });
+  }
+};
+
+module.exports = auth;

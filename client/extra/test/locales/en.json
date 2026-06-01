@@ -1,0 +1,16 @@
+{
+  "navbar": {
+    "home": "Home",
+    "auctions": "Auctions",
+    "language": "Language"
+  },
+  "index": {
+    "heading": "Welcome to Gavel Gallery",
+    "description": "Discover and bid on exclusive artworks and collectibles.",
+    "cta": "Explore Auctions"
+  },
+  "auctions": {
+    "heading": "Current Auctions",
+    "description": "Browse all active bids and find your next masterpiece."
+  }
+}

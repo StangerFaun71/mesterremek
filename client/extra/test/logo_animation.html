@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="../assets/logo/favicon.ico" />
+
+    <title>Gavel Gallery</title>
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/nav.css" />
+    <link rel="stylesheet" href="../css/index.css" />
+    <style>
+      /* Base setup */
+      .navbar__brand {
+        display: inline-flex;
+        align-items: center;
+        cursor: pointer;
+      }
+
+      /* Give the gavel a transform origin near the handle */
+      .logo-svg #Gavel {
+        transform-origin: 80% 20%;
+        transform-box: fill-box;
+        transition: transform 0.3s ease-out;
+      }
+
+      /* Animation keyframes */
+      @keyframes gavelHit {
+        0% {
+          transform: rotate(0deg) translateY(0);
+        }
+        30% {
+          transform: rotate(25deg) translateY(2px);
+        } /* backswing */
+        60% {
+          transform: rotate(-15deg) translateY(4px);
+        } /* hit */
+        80% {
+          transform: rotate(10deg) translateY(1px);
+        } /* bounce */
+        100% {
+          transform: rotate(0deg) translateY(0);
+        } /* rest */
+      }
+
+      /* The class JS will toggle */
+      .gavel-animate #Gavel {
+        animation: gavelHit 0.8s cubic-bezier(0.25, 1.4, 0.5, 1) forwards;
+      }
+    </style>
+    <script>
+      const brand = document.querySelector(".navbar__brand");
+      const svg = brand.querySelector(".logo-svg");
+
+      let isAnimating = false;
+
+      brand.addEventListener("mouseenter", () => {
+        if (isAnimating) return; // Prevent restart mid-animation
+        isAnimating = true;
+
+        svg.classList.add("gavel-animate");
+
+        // Remove class after animation finishes
+        svg.addEventListener(
+          "animationend",
+          () => {
+            svg.classList.remove("gavel-animate");
+            isAnimating = false;
+          },
+          { once: true }
+        );
+      });
+    </script>
+
+    <script src="../js/index.js" defer></script>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="../js/three.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="navbar__brand" href="index.html">
+        <svg
+          class="navbar__brand-icon logo-svg"
+          xmlns="http://www.w3.org/2000/svg"
+          version="1.1"
+          viewBox="0 0 124.637 108"
+        >
+          <g id="Background">
+            <rect
+              id="Backdrop"
+              class="st4"
+              x="3.989"
+              y="3.802"
+              width="100"
+              height="100"
+            />
+            <rect
+              id="Stroke"
+              class="st2"
+              x="1"
+              y="1"
+              width="106"
+              height="106"
+            />
+          </g>
+          <g id="column">
+            <rect
+              id="Base"
+              class="st0"
+              x="39"
+              y="91.5"
+              width="30"
+              height="12.302"
+            />
+            <path
+              id="Mid1"
+              class="st0"
+              d="M70.198,81.714s-9.099,3.786-16.198,3.786-16.198-3.786-16.198-3.786c1.659,1.056,2.392,5.124,1.198,7.786h30c-1.194-2.662-.461-6.729,1.198-7.786Z"
+            />
+            <path
+              id="Mid2"
+              class="st0"
+              d="M54,76.956h-21.769v2c7.797,0,12.478,4.544,21.769,4.544s13.973-4.544,21.769-4.544v-2h-21.769Z"
+            />
+            <path
+              id="Swirl1"
+              class="st3"
+              d="M32.245,86.419c0,1.168-.945,2.113-2.113,2.113s-2.113-.945-2.113-2.113c0-2.336,1.891-4.227,4.227-4.227s4.227,1.891,4.227,4.227c0,3.505-2.836,6.34-6.34,6.34s-6.34-2.836-6.34-6.34c0-4.673,3.781-8.454,8.454-8.454"
+            />
+            <path
+              id="Swirl2"
+              class="st3"
+              d="M75.755,86.419c0,1.168.945,2.113,2.113,2.113s2.113-.945,2.113-2.113c0-2.336-1.891-4.227-4.227-4.227s-4.227,1.891-4.227,4.227c0,3.505,2.836,6.34,6.34,6.34s6.34-2.836,6.34-6.34c0-4.673-3.781-8.454-8.454-8.454"
+            />
+            <line
+              id="Top"
+              class="st1"
+              x1="32.231"
+              y1="72.956"
+              x2="75.769"
+              y2="72.956"
+            />
+          </g>
+          <g id="Gavel">
+            <g id="Head">
+              <polygon
+                id="Cheek"
+                class="st0"
+                points="62.669 36.901 59.607 29.51 48.059 34.294 36.51 39.077 39.572 46.469 42.633 53.86 54.182 49.076 65.73 44.292 62.669 36.901"
+              />
+              <path
+                id="Neck1"
+                class="st0"
+                d="M54.947,50.924l-10.343,4.284c1.513.816,2.024,2.048,1.531,3.696l10.343-4.284,10.343-4.284c-1.513-.816-2.024-2.048-1.531-3.696l-10.343,4.284Z"
+              />
+              <path
+                id="Face1"
+                class="st0"
+                d="M57.243,56.467l-11.548,4.784h0c-.807,2.986,2.165,5.597,5.023,4.414l8.822-3.654,8.762-3.629c2.823-1.169,3.198-5.124.556-6.66l-.066-.038-11.548,4.784h0Z"
+              />
+              <path
+                id="Neck2"
+                class="st0"
+                d="M47.293,32.446l10.343-4.284c-1.513-.816-2.024-2.048-1.531-3.696l-10.343,4.284-10.343,4.284c1.513.816,2.024,2.048,1.531,3.696l10.343-4.284Z"
+              />
+              <path
+                id="Face2"
+                class="st0"
+                d="M44.997,26.903l11.548-4.784c.007-.024.013-.049.02-.073.782-2.954-2.279-5.485-5.102-4.316l-8.762,3.629-8.762,3.629c-2.823,1.169-3.198,5.124-.556,6.66l.066.038,11.548-4.784h0Z"
+              />
+            </g>
+            <g id="Handle">
+              <path
+                id="Grip"
+                class="st0"
+                d="M91.75,20.843c-11.497,6.706-21.536,11.102-28.903,11.263l3.061,7.391c5.324-5.096,15.53-9.086,28.402-12.474,3.013-.793,5.976-1.766,8.855-2.959l13.46-5.576-3.061-7.391-13.46,5.576c-2.879,1.192-5.662,2.599-8.353,4.169h0Z"
+              />
+              <path
+                id="Neck3"
+                class="st0"
+                d="M115.412,10.332l.765,1.848.765,1.848.765,1.848.765,1.848c.456-.784,1.072-1.039,1.848-.765l-.765-1.848-.765-1.848-.765-1.848-.765-1.848c-.355.742-.971.997-1.848.765Z"
+              />
+              <path
+                id="Knob"
+                class="st0"
+                d="M119.107,8.802l.765,1.848.765,1.848.765,1.848.765,1.848c2.041-.845,3.01-3.185,2.165-5.226s-3.185-3.01-5.226-2.165h.001Z"
+              />
+            </g>
+          </g>
+        </svg>
+        <span class="navbar__brand-name">GAVEL GALLERY</span>
+      </a>
+
+      <button class="navbar__menu-btn">
+        <svg
+          class="navbar__menu-icon logo-svg"
+          xmlns="http://www.w3.org/2000/svg"
+          version="1.1"
+          viewBox="0 0 108 108"
+        >
+          <g id="Background">
+            <rect
+              id="Backdrop"
+              class="st4"
+              x="3.989"
+              y="3.802"
+              width="100"
+              height="100"
+            />
+            <rect
+              id="Stroke"
+              class="st2"
+              x="1"
+              y="1"
+              width="106"
+              height="106"
+            />
+          </g>
+        </svg>
+      </button>
+      <ul class="navbar__menu">
+        <li>
+          <a class="navbar__menu-link" href="auctions.html">Auctions</a>
+        </li>
+        <li>
+          <a class="navbar__menu-link" href="sell.html">Sell</a>
+        </li>
+        <li>
+          <a class="navbar__menu-link" href="about.html">About</a>
+        </li>
+        <li>
+          <a class="navbar__menu-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+
+      <!-- <div class="navbar__actions">
+        <button class="navbar__toggle-theme">
+          <i class="fas fa-home"></i>
+        </button>
+
+        <div class="navbar__language">
+          <ul class="navbar__lang-list" role="listbox">
+            <li role="option">EN</li>
+            <li role="option">HU</li>
+          </ul>
+        </div>
+
+        <div class="navbar__auth">
+          <a class="navbar__auth-link" href="login.html">Login</a>
+          <a class="navbar__auth-link" href="register.html">Register</a>
+          <button class="navbar__profile">
+            <img class="navbar__profile-img" src="user.jpg" alt="Profile" />
+          </button>
+        </div>
+      </div> -->
+    </nav>
+    <section class="hero-section">
+      <div class="hero-inline-start">
+        <hr class="hero__divider" />
+        <h1 class="hero__heading">Place Bids or Sell:</h1>
+
+        <div class="column-container">
+          <button class="column-prev">
+            <svg
+              class="logo-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              version="1.1"
+              viewBox="0 0 62.41 22.8"
+            >
+              <g id="column">
+                <path
+                  id="Mid1"
+                  class="st0"
+                  d="M47.4,10.76s-9.1,3.79-16.2,3.79-16.2-3.79-16.2-3.79c1.66,1.06,2.39,5.12,1.2,7.79h30c-1.19-2.66-.46-6.73,1.2-7.79Z"
+                />
+                <path
+                  id="Mid2"
+                  class="st0"
+                  d="M31.21,6H9.44v2c7.8,0,12.48,4.54,21.77,4.54s13.97-4.54,21.77-4.54v-2h-21.77Z"
+                />
+                <path
+                  id="Swirl1"
+                  class="st3"
+                  d="M9.45,15.46c0,1.17-.94,2.11-2.11,2.11s-2.11-.94-2.11-2.11c0-2.34,1.89-4.23,4.23-4.23s4.23,1.89,4.23,4.23c0,3.5-2.84,6.34-6.34,6.34s-6.34-2.84-6.34-6.34c0-4.67,3.78-8.45,8.45-8.45"
+                />
+                <path
+                  id="Swirl2"
+                  class="st3"
+                  d="M52.96,15.46c0,1.17.94,2.11,2.11,2.11s2.11-.94,2.11-2.11c0-2.34-1.89-4.23-4.23-4.23s-4.23,1.89-4.23,4.23c0,3.5,2.84,6.34,6.34,6.34s6.34-2.84,6.34-6.34c0-4.67-3.78-8.45-8.45-8.45"
+                />
+                <line id="Top" class="st1" x1="9.44" y1="2" x2="52.98" y2="2" />
+              </g>
+            </svg>
+          </button>
+          <div class="column">
+            <div class="face front">Sculptures</div>
+            <div class="face bottom">Paintings</div>
+            <div class="face back">Photography</div>
+            <div class="face top">Antiques</div>
+          </div>
+          <button class="column-next">
+            <svg
+              class="logo-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              version="1.1"
+              viewBox="0 0 62.41 22.8"
+            >
+              <g id="column">
+                <path
+                  id="Mid1"
+                  class="st0"
+                  d="M47.4,10.76s-9.1,3.79-16.2,3.79-16.2-3.79-16.2-3.79c1.66,1.06,2.39,5.12,1.2,7.79h30c-1.19-2.66-.46-6.73,1.2-7.79Z"
+                />
+                <path
+                  id="Mid2"
+                  class="st0"
+                  d="M31.21,6H9.44v2c7.8,0,12.48,4.54,21.77,4.54s13.97-4.54,21.77-4.54v-2h-21.77Z"
+                />
+                <path
+                  id="Swirl1"
+                  class="st3"
+                  d="M9.45,15.46c0,1.17-.94,2.11-2.11,2.11s-2.11-.94-2.11-2.11c0-2.34,1.89-4.23,4.23-4.23s4.23,1.89,4.23,4.23c0,3.5-2.84,6.34-6.34,6.34s-6.34-2.84-6.34-6.34c0-4.67,3.78-8.45,8.45-8.45"
+                />
+                <path
+                  id="Swirl2"
+                  class="st3"
+                  d="M52.96,15.46c0,1.17.94,2.11,2.11,2.11s2.11-.94,2.11-2.11c0-2.34-1.89-4.23-4.23-4.23s-4.23,1.89-4.23,4.23c0,3.5,2.84,6.34,6.34,6.34s6.34-2.84,6.34-6.34c0-4.67-3.78-8.45-8.45-8.45"
+                />
+                <line id="Top" class="st1" x1="9.44" y1="2" x2="52.98" y2="2" />
+              </g>
+            </svg>
+          </button>
+        </div>
+        <div class="column-indicator-container">
+          <button class="column-indicator active"></button>
+          <button class="column-indicator"></button>
+          <button class="column-indicator"></button>
+          <button class="column-indicator"></button>
+        </div>
+
+        <sub class="hero__subheading">& More</sub>
+
+        <img
+          class="scroll-indicator"
+          src="../assets/img/scroll_down.gif"
+          alt="Scroll indicator"
+        />
+      </div>
+
+      <div class="hero-inline-end"></div>
+    </section>
+    <section>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita optio,
+      distinctio animi cum quasi provident quidem commodi consectetur voluptate,
+      rem culpa fuga iure nihil consequatur harum fugit necessitatibus,
+      dignissimos incidunt molestiae magni tenetur sit. Nobis perspiciatis iusto
+      quaerat earum veniam, illo sunt dolore! Totam debitis eos architecto.
+      Maxime dolores, facere fugit unde soluta nulla officia quis quos totam
+      minima cumque quo non quae esse earum praesentium. Facilis sequi excepturi
+      natus quas, ullam mollitia aperiam neque saepe. Debitis, et enim.
+      Excepturi voluptatibus molestiae rem sunt voluptas consectetur cum
+      suscipit nostrum, nam odio? Neque, unde corrupti? Facilis quas nemo
+      praesentium, sequi a fugiat expedita nisi nam reiciendis, enim, dolores
+      libero est? Sapiente veniam culpa officia! In accusantium reprehenderit
+      aperiam obcaecati odit? Repellat doloremque reprehenderit doloribus saepe
+      sed assumenda incidunt neque molestias. Iure laudantium voluptate sed
+      aperiam dignissimos quaerat deserunt similique, perferendis vitae quod
+      quas harum. Doloribus eligendi repudiandae molestiae nemo voluptas sequi
+      totam voluptate unde architecto ipsam expedita ipsa maiores illo est id,
+      velit obcaecati. Labore tenetur fugit nobis nihil sit! Nulla quod mollitia
+      quis iusto porro numquam et aliquid saepe sed magni laudantium, ipsa,
+      asperiores ullam atque distinctio iure animi explicabo dolores veniam
+      deserunt molestiae reiciendis eveniet. Incidunt, accusamus! Ipsum libero,
+      doloribus labore incidunt sint minus porro aperiam laborum qui. Incidunt
+      facere, beatae voluptatum voluptates natus ratione eligendi itaque
+      excepturi illo fugiat in minima culpa saepe tempora mollitia libero
+      quaerat unde assumenda nihil ducimus soluta adipisci? Id itaque hic magni
+      at eius perspiciatis esse explicabo quibusdam aspernatur, numquam expedita
+      quas culpa dolore sit sunt? Modi pariatur eos accusamus, quidem aut
+      dignissimos, eveniet veniam rem labore tempore amet fugiat, reiciendis
+      quibusdam ex illum. Iure molestias fuga nisi dolore, labore reiciendis
+      ducimus veniam deleniti sit consequatur repellendus placeat? Placeat et
+      officiis dolores numquam vitae in error illum incidunt aperiam ipsa
+      corporis doloremque doloribus voluptate inventore temporibus, qui
+      exercitationem itaque! Est veritatis consectetur odit libero voluptatibus
+      laborum aperiam, voluptatum dolorem beatae eum maxime natus debitis
+      tempora dicta laudantium laboriosam commodi quos! Distinctio earum
+      reiciendis itaque sed harum quia sequi rerum. Necessitatibus eaque sequi
+      quis expedita, at eius dolores repellat error? Illo voluptatum fuga quis
+      ipsum neque sint eaque dolore quidem non! Consectetur impedit dolorum
+      harum aut veritatis. Quam sed assumenda veritatis eveniet veniam sequi,
+      quis recusandae aperiam, culpa maiores cumque repellendus quae, tenetur
+      ullam blanditiis vel eligendi nobis consequuntur ducimus aliquid quas!
+      Porro quibusdam magni quos, unde error recusandae similique! Culpa
+      recusandae reprehenderit harum, ex praesentium fugiat unde totam officiis
+      ducimus consequatur error accusamus, necessitatibus sapiente velit
+      corrupti dolorum maxime eveniet a deleniti molestias. Earum eveniet
+      explicabo error aperiam laudantium sit unde. Veritatis recusandae
+      inventore nobis suscipit perspiciatis consectetur quasi maxime unde. Saepe
+      sapiente repellat temporibus blanditiis veniam inventore beatae qui non
+      incidunt ipsum, est dolore asperiores animi nobis voluptatum placeat quas
+      perspiciatis provident, cupiditate laudantium dolorum? Dolores cumque rem
+      ipsam rerum, cupiditate eum deserunt minima illum ea labore harum
+      perspiciatis aperiam optio sapiente qui fugit provident magnam nam dolor
+      alias! Ducimus officiis commodi placeat praesentium voluptatem maxime
+      fugiat! Fugiat rem saepe, est fugit et in sunt voluptates iusto sit ipsa
+      eos minus qui, quas quibusdam libero facilis magni. Ducimus deleniti
+      laborum, eum quod, atque vitae repellendus veniam qui, sint fugiat odio
+      iste nulla vero dignissimos minus tenetur dicta cupiditate expedita!
+      Eveniet, modi. Nobis pariatur at totam quis! Quaerat repudiandae ex minima
+      aperiam optio dolorum cumque perspiciatis iste culpa quia nesciunt nihil,
+      harum impedit nostrum esse quas distinctio dolore recusandae velit labore
+      sapiente porro explicabo magni! Deleniti unde alias quisquam eos fugit
+      eius earum esse porro nemo ex similique non at quos sit, odit ipsum,
+      assumenda aliquam ullam maiores nobis necessitatibus! At beatae
+      reprehenderit iure! Odio assumenda corrupti, consequatur ea blanditiis
+      soluta dicta velit odit quam aut iusto consectetur, veniam ad provident
+      dolor dolore ipsa? Nihil quos fugiat natus voluptates doloribus, provident
+      corporis molestias eius unde iusto facilis porro praesentium consequuntur
+      quisquam, vero quia. Praesentium saepe temporibus debitis sunt, unde
+      consequatur animi. Provident maiores amet commodi molestiae enim
+      recusandae cumque soluta nobis, ipsum molestias esse maxime animi suscipit
+      dolor rerum quam impedit voluptates nisi consequuntur facilis. Autem
+      voluptates vel fugit animi deserunt earum reprehenderit! Veniam quisquam
+      vero voluptatem ea dolores quis! Dolores, animi optio sapiente laudantium
+      vero odio pariatur officiis autem provident earum tempora ullam, aut ea
+      harum totam recusandae magnam! Recusandae delectus, aspernatur facere,
+      modi officia laudantium maxime illum mollitia alias quos est? Labore eaque
+      officia facilis quasi vero. Molestias, eos vel accusamus facilis quos nemo
+      sapiente saepe incidunt autem blanditiis asperiores rerum ut quaerat atque
+      eveniet natus. Enim officiis dicta deleniti nostrum quis iusto quia at
+      repudiandae architecto voluptatum, inventore explicabo. Sit iure libero
+      quod voluptates, facere id aliquam voluptatem delectus quae veniam
+      excepturi atque perspiciatis facilis impedit expedita voluptatum. Rem
+      dolor architecto, ab asperiores ipsam modi assumenda nesciunt error ex
+      corrupti soluta consequatur quis doloremque quas in beatae reiciendis unde
+      repudiandae cumque ea voluptates earum fugit? Facilis rem nihil voluptatum
+      veniam temporibus dolorum commodi aperiam laboriosam numquam at omnis,
+      ipsum culpa sapiente eos nam similique pariatur fugiat qui corrupti et!
+      Molestiae saepe, illo, iure pariatur nemo nam inventore necessitatibus,
+      tenetur ipsa autem maxime eius. Quisquam repellat praesentium atque dolore
+      vel sapiente, cumque animi aliquam, autem incidunt, modi omnis et possimus
+      perspiciatis fuga veniam magnam? Nam suscipit, adipisci aspernatur aliquam
+      assumenda porro modi? Quidem possimus expedita, nulla praesentium unde
+      optio saepe eos ea sint. Sunt dolores nisi provident quae ipsam. Porro
+      expedita nam illo fugit delectus cupiditate deleniti perspiciatis quisquam
+      beatae maxime recusandae, eligendi veniam sit pariatur nesciunt iste minus
+      earum! Deleniti ipsa velit officiis culpa repellat sint ullam qui minus ad
+      dolores debitis maiores consequuntur et aperiam explicabo, commodi
+      praesentium! Fuga sapiente similique non harum labore officia alias quo
+      itaque eligendi amet, eum unde! Dolorum magni a sapiente vero quod beatae
+      voluptatibus temporibus odit? Neque, nulla. Blanditiis eius, sit optio
+      cumque inventore hic id fuga labore rerum, quos quisquam laudantium, nobis
+      error? Odit, harum? Nulla, animi fuga in minus delectus quis iste ipsam
+      qui dolorum eaque error commodi corporis accusamus molestias voluptatem
+      assumenda nemo impedit dolorem ratione sit fugiat nam. Nisi culpa est at
+      quo laudantium quod aspernatur aperiam, minima facere mollitia in, earum
+      dolore labore? Impedit delectus saepe nisi distinctio et, sunt error
+      aspernatur provident! Dolorem eligendi asperiores unde nesciunt culpa,
+      modi veritatis ipsa ratione, natus quasi dicta consequuntur cumque iusto
+      consectetur quod sit optio minima maiores! Obcaecati neque atque maxime
+      unde dicta reiciendis tempore? Quam expedita iste unde ea quos quisquam
+      cumque nemo, fugiat doloremque? Provident officiis expedita quaerat? Natus
+      tempora, asperiores velit quia deleniti quo repudiandae dolorem quae
+      quisquam, nostrum illum animi! Harum delectus, id nihil cupiditate,
+      dolores praesentium aperiam itaque quis vero incidunt sequi autem neque
+      sit saepe? Eum quod praesentium ut! Eum, ducimus illum! Pariatur ratione
+      illum accusamus ex! Vero, voluptatem ducimus dolores dignissimos illo
+      reiciendis tenetur a labore incidunt ad temporibus cum ex? Commodi,
+      itaque, nobis velit, illum molestias totam unde amet natus harum suscipit
+      rerum. Molestiae non ullam quaerat eos veniam rem minima est perferendis
+      molestias, beatae, repellendus repellat sed corrupti consequuntur ex. At
+      illo reiciendis error, est esse nostrum iusto odio vitae repellendus
+      dignissimos pariatur eligendi corporis nemo laboriosam. Eveniet fugiat
+      dicta nihil consectetur inventore iste accusantium ex numquam earum
+      dignissimos, neque, pariatur assumenda vel culpa eius rerum. Suscipit
+      error placeat, dolorem facilis ipsam ut temporibus accusantium
+      perspiciatis exercitationem ex et aut. Nisi hic nesciunt velit doloremque
+      alias, odit temporibus magni assumenda dicta consectetur expedita
+      molestias! Est consequuntur cumque itaque, doloribus odio veniam aperiam
+      amet velit nihil aut officiis sapiente esse modi ut quisquam, ducimus, qui
+      omnis at. Labore impedit saepe facilis eius doloribus laboriosam corrupti
+      voluptatibus libero at. Optio labore nostrum quisquam voluptates mollitia
+      molestias! Facilis debitis, architecto aliquam, laboriosam et cupiditate
+      quo obcaecati fugit voluptatum numquam eum recusandae odit mollitia aut
+      quis, rerum ipsam blanditiis dignissimos molestiae? Reprehenderit
+      repellendus qui voluptates labore harum totam, in ut quidem eaque quos
+      nihil sint consequuntur iusto voluptas recusandae quas. Quae, assumenda,
+      facilis dicta numquam voluptas, fugiat error rem atque natus neque porro
+      cupiditate debitis nobis. Iste consequatur incidunt corporis ab autem
+      officiis, quia ipsum dicta vitae, neque iusto recusandae dolores, dolor
+      tempora veniam aut culpa. Error praesentium tenetur facilis fugit minus
+      repellat, omnis inventore optio expedita enim molestias quis nihil
+      dignissimos iure sequi maxime aspernatur molestiae neque perspiciatis quam
+      similique illum rem aliquid? Quisquam molestiae omnis fugit enim animi
+      laudantium consectetur voluptate, labore recusandae, quaerat aut sequi
+      repellat? Quisquam repellat laborum perspiciatis nostrum et maiores ad
+      ducimus officiis mollitia similique doloremque corporis officia deleniti
+      voluptates, ipsam eius voluptatibus rem odio iste recusandae. Animi enim
+      hic nisi, blanditiis alias ipsam! Sint illum optio incidunt fugiat
+      voluptatem qui itaque, ullam officia hic! Placeat, porro optio? Esse,
+      voluptates mollitia? Quas, quam facere architecto sint debitis minima quis
+      ullam ipsa non ea doloremque aut id distinctio iure tenetur. Molestiae id
+      enim sunt nobis, perspiciatis tempora! Quasi sunt dicta, perspiciatis
+      ipsum error tempora in! Esse provident laudantium aliquid ea deserunt
+      iure, quasi dolor voluptates neque iste repellendus assumenda eius, amet
+      fugiat ad ratione a, quisquam similique nisi fugit nihil rerum natus. A
+      pariatur quis, ipsa quibusdam non mollitia reiciendis aut sint eveniet
+      nemo, dicta consectetur possimus officiis unde deleniti exercitationem
+      maiores eum beatae amet nulla fugiat. Voluptate quaerat molestias esse
+      recusandae minus incidunt rerum excepturi tenetur, et fuga est culpa
+      repudiandae, harum cum commodi quia eveniet odio eaque quam dolor
+      exercitationem consectetur? Quo quisquam omnis ullam eveniet facilis iure
+      perferendis ad, earum at nesciunt expedita itaque, dolorum eaque quae
+      optio sequi! Corrupti totam sapiente aperiam nesciunt consectetur facere
+      debitis enim maxime maiores, ratione mollitia sed deserunt dignissimos
+      exercitationem magnam dolore voluptas quidem hic quae. Itaque, sed
+      molestias non ex illo eius porro assumenda. Voluptatum tenetur quas porro
+      excepturi accusantium laudantium numquam, optio cupiditate ratione quod,
+      aliquam eos officia harum at quasi totam ipsa delectus. Error soluta
+      architecto, voluptates et porro dolore repellat minus cum ut excepturi
+      incidunt provident ad illum totam quos iusto facilis vero ipsam optio
+      repellendus quasi accusantium est alias? Libero aperiam dicta praesentium
+      nam atque minus delectus odit eligendi adipisci quidem voluptatum iure
+      modi culpa eos nostrum labore ad, tempore, rerum non assumenda! Deleniti
+      fuga rem alias error, ipsa debitis libero sed, corrupti ipsum porro
+      nesciunt totam voluptates consequuntur blanditiis mollitia doloribus
+      veniam, voluptatum veritatis rerum. Minus aliquid debitis qui quia fuga,
+      officiis similique in tenetur sunt rem accusantium atque quisquam earum
+      commodi, cum officia quidem? Cumque quas voluptatem obcaecati, provident
+      accusantium ex, quo voluptatum voluptas similique minus veritatis dolore
+      dolorum perferendis. Magnam omnis qui iure atque! Odio dolore asperiores
+      corrupti atque numquam illo blanditiis perspiciatis, suscipit, ex pariatur
+      voluptas beatae repellat recusandae omnis doloribus! Tenetur neque
+      dolorem, consectetur nisi iusto aliquid rem illo nam doloribus omnis,
+      consequuntur rerum cupiditate magnam! Nihil maiores assumenda
+      necessitatibus illum perferendis vitae adipisci, repellat obcaecati
+      voluptatibus officiis modi ullam eius unde dolorem, tempora, veritatis
+      ipsa molestiae dolorum est enim quo minima. Reprehenderit quos, repellat
+      hic, sunt minima consequatur nihil, dolore veniam voluptas optio magnam.
+      Nostrum laboriosam et impedit repellat corrupti tempora, a culpa. Ut
+      tenetur, suscipit voluptatem amet esse odio. Temporibus sequi quo vel
+      impedit voluptatem voluptas amet pariatur aperiam illum iste. Sunt
+      nostrum, magni quaerat ducimus harum accusantium, culpa facilis eveniet
+      vitae sapiente dolore sit eos, vel aliquid fugit similique quos! Ex,
+      exercitationem. Sequi architecto tempora est, deleniti nemo excepturi eius
+      saepe qui debitis aliquam illum atque numquam cum vel earum? Animi
+      repudiandae aliquam doloribus ipsum quas tempore at minima, nemo sunt!
+      Vero, magnam, distinctio in alias neque modi pariatur maiores nemo unde
+      quasi corporis error doloribus minus voluptas laudantium! Eveniet eum
+      asperiores culpa deleniti ratione molestias perferendis aut! Qui officiis
+      cum expedita est illum ut soluta doloribus, quaerat optio laudantium
+      dolore molestiae aut explicabo blanditiis perferendis consequatur officia
+      eius animi. Omnis fuga deserunt in cupiditate totam molestiae cum? Alias
+      ducimus molestiae sint eveniet eum, corporis modi reiciendis, blanditiis,
+      dolores quisquam qui! Provident quam nihil molestiae nam hic voluptatem
+      facilis nesciunt corrupti, dignissimos eum illo assumenda reprehenderit
+      atque dicta exercitationem unde! Pariatur aperiam vel nulla reiciendis
+      tempora sapiente enim alias voluptatum quaerat autem officiis commodi
+      aspernatur qui, consectetur maiores laudantium unde accusamus nostrum cum?
+      Magni quibusdam quasi laudantium eaque.
+    </section>
+  </body>
+</html>

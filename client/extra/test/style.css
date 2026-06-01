@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #111;
+  overflow-x: hidden;
+}
+
+.three-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

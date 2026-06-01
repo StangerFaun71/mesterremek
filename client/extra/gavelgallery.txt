@@ -1,0 +1,141 @@
+# 🎨 Digitális Műalkotás Aukció – Projektterv
+
+## 🔑 Fő funkciók
+
+1. **Regisztráció és bejelentkezés**
+
+   * Felhasználói fiókok létrehozása.
+   * Két szerepkör:
+
+     * *Művész/Eladó*: alkotások feltöltése.
+     * *Vásárló*: licitálás.
+   * Profilkép + bemutatkozás.
+
+2. **Műtárgyak feltöltése**
+
+   * Kép + cím + leírás + kezdő ár.
+   * Kategória (pl. festmény, fotó, 3D modell).
+   * Feltöltési dátum.
+
+3. **Aukciók**
+
+   * Minden alkotáshoz licitálási lehetőség.
+   * Időzített aukció: adott dátum után lezárul.
+   * Licitek listája (ki mennyit ajánlott).
+   * Aukció vége után: nyertes kijelölése.
+
+4. **Kosár / Vásárlás**
+
+   * Licitnyertes → “kosárba” kerül, majd vásárlás (fizetés helyett: visszaigazolás).
+
+5. **Felhasználói profil**
+
+   * Saját feltöltött műtárgyak.
+   * Aktív licitek.
+   * Megnyert művek.
+
+---
+
+## 📊 Adatbázis szerkezet (pl. MySQL/MongoDB)
+
+**Felhasználók (users)**
+
+* id
+* név
+* email
+* jelszó (hash)
+* szerepkör (eladó/vásárló/admin)
+* profilkép\_url
+* bio
+
+**Műtárgyak (artworks)**
+
+* id
+* cím
+* kép\_url
+* leírás
+* kezdőár
+* aktuális\_ár
+* aukció\_kezdete
+* aukció\_vége
+* eladó\_id (foreign key → users.id)
+
+**Licit (bids)**
+
+* id
+* artwork\_id (foreign key)
+* user\_id (foreign key)
+* összeg
+* időbélyeg
+
+**Rendelések (orders)**
+
+* id
+* artwork\_id
+* user\_id (nyertes vásárló)
+* ár
+* státusz (pl. “folyamatban”, “átadva”)
+
+---
+
+## 🌐 Oldalstruktúra
+
+### Nyilvános részek
+
+* **Főoldal** → aktuális aukciók kiemelve.
+* **Keresés/kategóriák** → szűrés (pl. festmény, fotó).
+* **Regisztráció/bejelentkezés**.
+
+### Bejelentkezett felhasználónak
+
+* **Profil oldal**: saját adatok + feltöltött művek + licitek.
+* **Új műtárgy feltöltése** (csak eladónak).
+* **Aukció részletei**: kép nagyban, licit gomb.
+* **Licit történet**: ki licitált, mikor, mennyit.
+* **Kosár / nyertes vásárlások**.
+
+### Admin (opcionális, ha van idő)
+
+* Felhasználók kezelése.
+* Aukciók moderálása.
+* Tiltás/report funkció.
+
+---
+
+## 💡 Extrák / Kreatív ötletek
+
+* **Élő licit frissítés** (WebSocket vagy AJAX → nem kell frissíteni az oldalt, valós időben nő a licit).
+* **Időzítő kijelzés** (pl. “Aukció vége: 01:23:12”).
+* **Értesítések**: ha valaki túllicitál, e-mail / belső értesítés.
+* **Top művészek rangsora** (ki adta el a legtöbb művet).
+* **Virtuális kiállítás mód**: művek rácsos galériában, mintha galériában lennél.
+* **Dark mode / light mode váltás** → művészethez stílusos.
+* **Kommentek / értékelések** a műveknél.
+* **NFT-szerű extra** (ha nagyon menőzni akartok: “blockchain fake verzió” – azaz minden vásárlás kap egy “tanúsítványt”).
+
+---
+
+## 👥 3 fős csapatmunka felosztás
+
+1. **Frontend**
+
+   * HTML/CSS/JS (kinézet, licit UI, reszponzív design).
+   * Kosár, művek galéria.
+
+2. **Backend**
+
+   * Node.js + Express (vagy PHP).
+   * Login/Regisztráció API, feltöltés kezelése, licit logika.
+
+3. **Adatbázis & Logika**
+
+   * MySQL/MongoDB táblák.
+   * Aukció időzítések kezelése.
+   * Nyertes meghatározása.
+
+---
+
+👉 Ez így egy **komplett, kreatív projekt**: webshop-alap + extra funkciók (licit, művészet).
+Ha akarjátok, adhatok egy **konkrét mockupot** (képernyőterveket, pl. főoldal, aukció oldal, profil), vagy egy **API tervet** (milyen végpontok kellenek: `/login`, `/artworks`, `/bids` stb.).
+
+Szeretnéd, hogy inkább a **képernyőterveket** rajzoljam fel, vagy az **API végpontokat** dolgozzam ki részletesen?

@@ -1,0 +1,292 @@
+h1 {
+  margin-block: 2rem 5rem;
+
+  font-family: "Playfair", serif;
+  font-size: 4rem;
+  font-weight: 900;
+  color: var(--clr-accent-dark);
+
+  & i {
+    font-style: italic;
+    color: var(--clr-accent-light);
+  }
+
+  @media (max-width: 600px) {
+    margin-block: 1rem 2rem;
+    font-size: 2.5rem;
+  }
+}
+
+.edit-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 2rem;
+
+  color: var(--clr-accent-dark);
+
+  & .status-message {
+    margin-block-end: 5.5rem;
+
+    @media (max-width: 600px) {
+      margin-block-end: 2.5rem;
+    }
+  }
+}
+
+.sell__form {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4em;
+
+  font-size: 1rem;
+
+  & > * {
+    flex: 1;
+  }
+
+  & .sell__form-inline-start {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+
+    & .sell__form-row {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: inherit;
+
+      & div {
+        position: relative;
+        display: flex;
+        align-items: center;
+        inline-size: 100%;
+      }
+
+      & label {
+        padding-block: 0.25em;
+        position: absolute;
+        top: 0.3em;
+        left: 1em;
+        right: 1em;
+        background-color: var(--clr-main-light);
+
+        white-space: nowrap;
+        cursor: text;
+        color: var(--clr-brand);
+
+        & .required {
+          display: none;
+        }
+
+        &:has(+ .input:focus-visible),
+        &:has(+ .input:not(:placeholder-shown)) {
+          right: auto;
+          top: -0.825em;
+          padding: 0 1em;
+
+          background: linear-gradient(
+            transparent 0.8em,
+            var(--clr-main-light) 0.8em 2em
+          );
+
+          & .required {
+            display: inline-block;
+            color: var(--clr-accent-light);
+          }
+        }
+        &:has(+ .input:disabled) {
+          color: var(--clr-main-dark);
+        }
+      }
+
+      & .input {
+        inline-size: 100%;
+        padding: 0.5em 1em;
+
+        background-color: var(--clr-main-light);
+        border: 0.125em solid var(--clr-main-dark);
+        outline: 0;
+
+        color: var(--clr-brand);
+        font-size: 1rem;
+
+        &:is(textarea) {
+          field-sizing: content;
+          resize: vertical;
+          min-block-size: calc(3lh + 2 * 0.625em);
+          max-block-size: calc(10lh + 2 * 0.625em);
+          line-height: 1.5em;
+          scrollbar-color: var(--clr-brand) var(--clr-main-light);
+        }
+
+        &:is(:-webkit-autofill, :autofill) {
+          box-shadow: 0 0 0 1000px var(--clr-main-light) inset;
+          -webkit-box-shadow: 0 0 0 1000px var(--clr-main-light) inset;
+
+          -webkit-text-fill-color: var(--clr-main-light);
+          caret-color: var(--clr-main-light);
+        }
+
+        &:focus-visible,
+        &:hover,
+        &:not(:placeholder-shown) {
+          border-color: var(--clr-brand);
+        }
+        &::placeholder {
+          color: var(--clr-main-dark);
+        }
+
+        &:disabled {
+          cursor: not-allowed;
+          opacity: 1;
+          border-color: var(--clr-main-dark);
+          color: var(--clr-main-dark);
+        }
+      }
+    }
+  }
+  & .sell__form-inline-end {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2em;
+
+    & .upload-area {
+      padding: 3rem 2rem;
+      background-color: var(--clr-main-light);
+      border: 0.125rem solid var(--clr-main-dark);
+
+      color: var(--clr-brand);
+      text-align: center;
+      cursor: pointer;
+
+      transition: all var(--transition);
+
+      & i {
+        margin-block-end: 1.5rem;
+        font-size: 4rem;
+        color: var(--clr-main-dark);
+        transition: all var(--transition);
+      }
+      & p {
+        font-size: 1.2rem;
+        font-weight: 500;
+      }
+      & span {
+        font-size: 0.8rem;
+      }
+
+      &:not(:has(+ #new-images:disabled)).drag {
+        background-color: var(--clr-main-dark);
+      }
+
+      &:not(:has(+ #new-images:disabled)):hover,
+      &:not(:has(+ #new-images:disabled)).drag {
+        border-color: var(--clr-brand);
+        & i {
+          color: var(--clr-brand);
+        }
+      }
+
+      &:has(+ #new-images:disabled) {
+        cursor: not-allowed;
+      }
+    }
+    & #file-input {
+      display: none;
+    }
+    & .image-previews {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+
+      & .preview-item {
+        position: relative;
+
+        block-size: 5rem;
+        aspect-ratio: 1;
+
+        overflow: hidden;
+
+        filter: var(--drop-shadow-2);
+
+        & img {
+          block-size: 100%;
+          inline-size: 100%;
+          object-fit: cover;
+        }
+
+        & .remove-image {
+          position: absolute;
+          top: 0.25rem;
+          right: 0.25rem;
+
+          display: grid;
+          place-items: center;
+
+          block-size: 1.5rem;
+          aspect-ratio: 1;
+
+          background-color: var(--clr-accent-dark);
+          border: none;
+          outline: none;
+          border-radius: 50%;
+
+          line-height: 1rem;
+          color: var(--clr-main-light-light);
+          cursor: pointer;
+
+          transition: all var(--transition);
+
+          &:hover,
+          &:focus-visible {
+            background-color: var(--clr-accent-light);
+          }
+        }
+      }
+    }
+
+    & .sell__form-inline-end__btns {
+      display: flex;
+      gap: 1rem 2rem;
+      flex-wrap: wrap;
+
+      & .btn-cta {
+        flex: 1;
+
+        font-size: 1.5rem;
+        filter: none;
+
+        &:disabled {
+          cursor: not-allowed;
+        }
+      }
+    }
+
+    & .error-message {
+      color: var(--clr-accent-light);
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  & .sell__form {
+    & .sell__form-inline-start {
+      & .sell__form-row {
+        flex-wrap: wrap;
+      }
+    }
+    & .sell__form-inline-end {
+      & .sell__form-inline-end__btns {
+        & .btn-cta {
+          font-size: 1.1rem;
+        }
+      }
+    }
+  }
+}
